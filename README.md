@@ -1,268 +1,88 @@
-Welcome to your new TanStack Start app!
+# 快知速览 (QuickDigest) · 科技与前沿资讯速览
 
-# AI Digest (MVP)
+多维一手信源聚合、自动化抓取去重聚类、客观精炼提炼的每日资讯速览平台。支持 Gemini / GPT 封面模型生成、Cloudflare R2 对象存储托管、Cloudflare Workers / Pages 极速部署。
 
-This repo includes a daily AI Digest generator that pulls English first-party sources,
-uses an OpenAI-compatible LLM to write MDX, and stores output in git under
-`content/digest/YYYY-MM-DD/`.
+---
 
-## Configure LLM env
+## 核心特性
 
-Create `.env.local` with:
+- 🌐 **全方位多信源矩阵**：涵盖官方技术博客（OpenAI、Anthropic、Google AI、GitHub 等）、全球权威科技媒体（TechCrunch、Ars Technica、Wired、MIT 科技评论等）、创新产品（Product Hunt）与极客社区（Hacker News、Solidot、少数派、Hugging Face 论文）。
+- 🎯 **非黑盒确定性初筛**：通过 URL 规范化、标题语义与实体聚类去重，结合公信力权重、新鲜度衰减与多源交叉热度进行确定性算法打分。
+- 🎨 **Gemini / GPT 封面模型自适应**：
+  - 支持 **Gemini 图像模型**（如 `gemini-3.1-flash-image`）通过 OpenAI-compatible `/chat/completions` 多模态格式自动提取返回图像；
+  - 兼容 GPT 图像模型（`gpt-image-*`、`dall-e-3`）的 `/images/generations` 接口；
+  - 自动回退保障：若未启用封面模型或生成失败，自动回退到文章原始 `og:image`。
+- ☁️ **Cloudflare R2 存储支持**：配置 R2 密钥后，每日封面图自动上传至 Cloudflare R2 存储桶，支持绑定自定义 CDN 域名。
+- ⚡ **Cloudflare Workers 部署就绪**：预置 `wrangler.jsonc` 与 `public/_redirects`，一键部署为 Cloudflare Workers 单页应用（SPA）。
+- 🚫 **纯粹阅读体验**：移除冗余复杂的邮箱订阅弹窗与营销商单，专注高效阅读与出处溯源。
+
+---
+
+## 环境变量配置 (`.env`)
 
 ```bash
+# 1. LLM 接口配置（支持各类 OpenAI-compatible 代理或原生接口）
 LLM_API_KEY=your_api_key
-LLM_MODEL=gpt-4.1-mini
-LLM_BASE_URL=https://api.openai.com/v1
-DIGEST_ENABLE_COVER_MODEL=false
-DIGEST_COVER_MODEL=gpt-image-1
+LLM_BASE_URL=https://cpa.bytesnex.site/v1
+LLM_MODEL=gemini-3.5-flash-lite
+
+# 2. 封面图像模型配置
+# 开启模型封面生成：true / false
+DIGEST_ENABLE_COVER_MODEL=true
+# 封面模型：支持 gemini-3.1-flash-image 或 gpt-image-1 等
+DIGEST_COVER_MODEL=gemini-3.1-flash-image
+
+# 3. Cloudflare R2 存储配置（可选，不配置时保存在本地 public/images/）
+R2_ACCOUNT_ID=your_cloudflare_account_id
+R2_ACCESS_KEY_ID=your_r2_access_key_id
+R2_SECRET_ACCESS_KEY=your_r2_secret_access_key
+R2_BUCKET_NAME=your_r2_bucket_name
+R2_PUBLIC_URL=https://img.yourdomain.com
 ```
 
-`LLM_BASE_URL` and `LLM_MODEL` are optional. If omitted, defaults are used.
-`DIGEST_ENABLE_COVER_MODEL` controls whether to call an image model for cover generation.
-If the model does not support image generation, the script falls back to `og:image`.
+---
 
-## Generate digest manually
+## 本地开发与生成
 
 ```bash
+# 安装依赖
+bun install
+
+# 启动本地开发服务 (http://localhost:3000)
+bun run dev
+
+# 采集信源并生成今日资讯速览
 bun run digest:generate
-```
 
-Use `--force` to regenerate an existing day:
-
-```bash
+# 强制重新生成今日内容
 bun run digest:generate --force
 ```
 
-## Selection logic (non-LLM)
+---
 
-Story selection does not rely on LLM:
-
-- Fetch from configured primary sources (official/media/HN/HF papers)
-- Dedupe + cluster by URL/title similarity
-- Score by source weight, recency, HN engagement, cluster size
-- Pick top-attention stories from highest-ranked clusters
-
-LLM is only used for drafting article text from selected sources.
-
-## Tests
+## 自动化测试
 
 ```bash
-# deterministic picker unit tests
+# 运行确定性故事筛选测试
 bun run digest:test:picker
 
-# fixture-based source fetch tests (offline, stable)
+# 运行信源抓取测试（Mock 离线稳定测试，覆盖全部 16+ 个信源）
 bun run digest:test:sources
 
-# live source tests (network required, optional)
+# 运行实时网络信源探测（可选）
 bun run digest:test:sources:live
-
-# playwright UI smoke test (build + candidate-list assertion)
-bun run digest:test:playwright
 ```
 
-## Run frontend
+---
+
+## Cloudflare 部署
+
+项目内置 `wrangler`，已配置单页应用（SPA）重定向规则：
 
 ```bash
-bun run dev
+# 构建并部署到 Cloudflare Workers
+bun run deploy
+
+# 或构建并部署到 Cloudflare Pages
+bun run pages:deploy
 ```
-
-# Getting Started
-
-To run this application:
-
-```bash
-bun install
-bun --bun run dev
-```
-
-# Building For Production
-
-To build this application for production:
-
-```bash
-bun --bun run build
-```
-
-## Testing
-
-This project uses [Vitest](https://vitest.dev/) for testing. You can run the tests with:
-
-```bash
-bun --bun run test
-```
-
-## Styling
-
-This project uses [Tailwind CSS](https://tailwindcss.com/) for styling.
-
-### Removing Tailwind CSS
-
-If you prefer not to use Tailwind CSS:
-
-1. Remove the demo pages in `src/routes/demo/`
-2. Replace the Tailwind import in `src/styles.css` with your own styles
-3. Remove `tailwindcss()` from the plugins array in `vite.config.ts`
-4. Uninstall the packages: `bun install @tailwindcss/vite tailwindcss -D`
-
-## Linting & Formatting
-
-This project uses [eslint](https://eslint.org/) and [prettier](https://prettier.io/) for linting and formatting. Eslint is configured using [tanstack/eslint-config](https://tanstack.com/config/latest/docs/eslint). The following scripts are available:
-
-```bash
-bun --bun run lint
-bun --bun run format
-bun --bun run check
-```
-
-## Routing
-
-This project uses [TanStack Router](https://tanstack.com/router) with file-based routing. Routes are managed as files in `src/routes`.
-
-### Adding A Route
-
-To add a new route to your application just add a new file in the `./src/routes` directory.
-
-TanStack will automatically generate the content of the route file for you.
-
-Now that you have two routes you can use a `Link` component to navigate between them.
-
-### Adding Links
-
-To use SPA (Single Page Application) navigation you will need to import the `Link` component from `@tanstack/react-router`.
-
-```tsx
-import { Link } from "@tanstack/react-router";
-```
-
-Then anywhere in your JSX you can use it like so:
-
-```tsx
-<Link to="/about">About</Link>
-```
-
-This will create a link that will navigate to the `/about` route.
-
-More information on the `Link` component can be found in the [Link documentation](https://tanstack.com/router/v1/docs/framework/react/api/router/linkComponent).
-
-### Using A Layout
-
-In the File Based Routing setup the layout is located in `src/routes/__root.tsx`. Anything you add to the root route will appear in all the routes. The route content will appear in the JSX where you render `{children}` in the `shellComponent`.
-
-Here is an example layout that includes a header:
-
-```tsx
-import { HeadContent, Scripts, createRootRoute } from '@tanstack/react-router'
-
-export const Route = createRootRoute({
-  head: () => ({
-    meta: [
-      { charSet: 'utf-8' },
-      { name: 'viewport', content: 'width=device-width, initial-scale=1' },
-      { title: 'My App' },
-    ],
-  }),
-  shellComponent: ({ children }) => (
-    <html lang="en">
-      <head>
-        <HeadContent />
-      </head>
-      <body>
-        <header>
-          <nav>
-            <Link to="/">Home</Link>
-            <Link to="/about">About</Link>
-          </nav>
-        </header>
-        {children}
-        <Scripts />
-      </body>
-    </html>
-  ),
-})
-```
-
-More information on layouts can be found in the [Layouts documentation](https://tanstack.com/router/latest/docs/framework/react/guide/routing-concepts#layouts).
-
-## Server Functions
-
-TanStack Start provides server functions that allow you to write server-side code that seamlessly integrates with your client components.
-
-```tsx
-import { createServerFn } from '@tanstack/react-start'
-
-const getServerTime = createServerFn({
-  method: 'GET',
-}).handler(async () => {
-  return new Date().toISOString()
-})
-
-// Use in a component
-function MyComponent() {
-  const [time, setTime] = useState('')
-  
-  useEffect(() => {
-    getServerTime().then(setTime)
-  }, [])
-  
-  return <div>Server time: {time}</div>
-}
-```
-
-## API Routes
-
-You can create API routes by using the `server` property in your route definitions:
-
-```tsx
-import { createFileRoute } from '@tanstack/react-router'
-import { json } from '@tanstack/react-start'
-
-export const Route = createFileRoute('/api/hello')({
-  server: {
-    handlers: {
-      GET: () => json({ message: 'Hello, World!' }),
-    },
-  },
-})
-```
-
-## Data Fetching
-
-There are multiple ways to fetch data in your application. You can use TanStack Query to fetch data from a server. But you can also use the `loader` functionality built into TanStack Router to load the data for a route before it's rendered.
-
-For example:
-
-```tsx
-import { createFileRoute } from '@tanstack/react-router'
-
-export const Route = createFileRoute('/people')({
-  loader: async () => {
-    const response = await fetch('https://swapi.dev/api/people')
-    return response.json()
-  },
-  component: PeopleComponent,
-})
-
-function PeopleComponent() {
-  const data = Route.useLoaderData()
-  return (
-    <ul>
-      {data.results.map((person) => (
-        <li key={person.name}>{person.name}</li>
-      ))}
-    </ul>
-  )
-}
-```
-
-Loaders simplify your data fetching logic dramatically. Check out more information in the [Loader documentation](https://tanstack.com/router/latest/docs/framework/react/guide/data-loading#loader-parameters).
-
-# Demo files
-
-Files prefixed with `demo` can be safely deleted. They are there to provide a starting point for you to play around with the features you've installed.
-
-# Learn More
-
-You can learn more about all of the offerings from TanStack in the [TanStack documentation](https://tanstack.com).
-
-For TanStack Start specific documentation, visit [TanStack Start](https://tanstack.com/start).

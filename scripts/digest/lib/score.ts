@@ -4,7 +4,8 @@ const SOURCE_WEIGHT: Record<SourceType, number> = {
   official: 42,
   media: 28,
   papers: 24,
-  community: 16,
+  community: 20,
+  product: 26,
 }
 
 const HOUR_MS = 60 * 60 * 1000
@@ -47,8 +48,10 @@ export function scoreCandidates(items: CandidateItem[]): CandidateItem[] {
       score: scoreItem(item, now),
     }))
     .sort((a, b) => {
-      const scoreDiff = (b.score ?? 0) - (a.score ?? 0)
+      const scoreDiff = b.score - a.score
       if (scoreDiff !== 0) return scoreDiff
-      return new Date(b.publishedAt).valueOf() - new Date(a.publishedAt).valueOf()
+      return (
+        new Date(b.publishedAt).valueOf() - new Date(a.publishedAt).valueOf()
+      )
     })
 }

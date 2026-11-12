@@ -1,4 +1,9 @@
-export type SourceType = 'official' | 'media' | 'community' | 'papers'
+export type SourceType =
+  | 'official'
+  | 'media'
+  | 'community'
+  | 'papers'
+  | 'product'
 
 export type SourceItem = {
   title: string

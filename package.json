@@ -17,7 +17,9 @@
     "digest:test:picker": "vitest run --config vitest.digest.config.ts tests/digest/picker.test.ts",
     "digest:test:sources": "vitest run --config vitest.digest.config.ts tests/digest/sources.fixture.test.ts",
     "digest:test:sources:live": "RUN_LIVE_SOURCE_TESTS=1 vitest run --config vitest.digest.config.ts tests/digest/sources.live.test.ts",
-    "digest:test:playwright": "bun run build && vitest run --config vitest.digest.config.ts tests/digest/playwright.digest.test.ts"
+    "digest:test:playwright": "bun run build && vitest run --config vitest.digest.config.ts tests/digest/playwright.digest.test.ts",
+    "deploy": "bun run build && wrangler deploy",
+    "pages:deploy": "bun run build && wrangler pages deploy dist"
   },
   "dependencies": {
     "@mozilla/readability": "^0.6.0",
@@ -37,6 +39,7 @@
     "undici": "^7.22.0"
   },
   "devDependencies": {
+    "@aws-sdk/client-s3": "^3.1167.0",
     "@content-collections/core": "^0.13.1",
     "@content-collections/markdown": "^0.1.4",
     "@content-collections/mdx": "^0.2.2",
@@ -51,15 +54,18 @@
     "@types/node": "^22.19.13",
     "@types/react": "^19.2.14",
     "@types/react-dom": "^19.2.3",
+    "@types/sharp": "^0.32.0",
     "@vitejs/plugin-react": "^5.1.4",
     "jsdom": "^27.4.0",
     "prettier": "^3.8.1",
     "remark-gfm": "^4.0.1",
     "shadcn": "^3.8.5",
+    "sharp": "^0.35.5",
     "typescript": "^5.9.3",
     "vite": "^7.3.1",
     "vite-tsconfig-paths": "^5.1.4",
     "vitest": "^3.2.4",
+    "wrangler": "^4.160.1",
     "zod": "^4.3.6"
   }
 }

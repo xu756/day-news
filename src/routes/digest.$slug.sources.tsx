@@ -4,7 +4,7 @@ import {
   getSourcesForDay,
 } from '#/lib/digest'
 import { RevealOnScroll } from '#/components/RevealOnScroll'
-import { SITE_URL } from '#/lib/site'
+import { SITE_NAME, SITE_URL } from '#/lib/site'
 import { Link, createFileRoute, notFound } from '@tanstack/react-router'
 
 export const Route = createFileRoute('/digest/$slug/sources')({
@@ -30,7 +30,7 @@ export const Route = createFileRoute('/digest/$slug/sources')({
           href: `${SITE_URL}/digest/${encodeURIComponent(params.slug)}/sources`,
         },
       ],
-      meta: [{ title: `${title} | AI资讯速览` }],
+      meta: [{ title: `${title} | ${SITE_NAME}` }],
     }
   },
   component: DigestSourcesPage,

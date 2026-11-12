@@ -1,5 +1,6 @@
 import { mkdir, readdir, unlink, writeFile } from 'node:fs/promises'
 import path from 'node:path'
+import yaml from 'js-yaml'
 import { clusterCandidates, dedupeCandidates, normalizeUrl } from './lib/dedupe'
 import type { PickedStory, RelatedStoryContext, WrittenStory } from './lib/llm'
 import { assertLlmConfigured, writeMdx } from './lib/llm'
@@ -93,7 +94,7 @@ function buildFallbackArticle(
 
   return {
     title: story.headline,
-    description: `${story.headline}：基于英文一手来源的当日摘要。`,
+    description: `${story.headline}：基于多源一手信源的当日资讯速览。`,
     category: story.category,
     sourceUrls,
     bodyMarkdown: [
@@ -153,6 +154,7 @@ function buildFrontmatter(params: {
   sources: DigestSource[]
   candidateItems: DigestCandidateItem[]
   heroImage?: string
+  heroImageOriginal?: string
 }): string {
   const sourceUrlBlock = params.sourceUrls.length
     ? [
@@ -215,6 +217,9 @@ function buildFrontmatter(params: {
     ...sourcesBlock,
     ...candidateItemsBlock,
     params.heroImage ? `heroImage: ${toYamlString(params.heroImage)}` : '',
+    params.heroImageOriginal
+      ? `heroImageOriginal: ${toYamlString(params.heroImageOriginal)}`
+      : '',
     '---',
   ]
     .filter(Boolean)
@@ -232,6 +237,7 @@ function buildMdxFile(params: {
   sources: DigestSource[]
   candidateItems: DigestCandidateItem[]
   heroImage?: string
+  heroImageOriginal?: string
   bodyMarkdown: string
 }): string {
   return `${buildFrontmatter(params)}\n\n${params.bodyMarkdown.trim()}\n`
@@ -279,6 +285,83 @@ async function getContextForStory(
   return contexts
 }
 
+function buildDayDataYaml(params: {
+  date: string
+  candidates: CandidateItem[]
+  coverImage?: string
+  coverAlt?: string
+}): string {
+  const byUrl = new Map<
+    string,
+    {
+      title: string
+      url: string
+      sourceNames: string[]
+      sourceTypes: string[]
+      score?: number
+      mentions: number
+    }
+  >()
+
+  for (const candidate of params.candidates) {
+    const key = candidate.normalizedUrl || normalizeUrl(candidate.url)
+    const existing = byUrl.get(key)
+
+    if (!existing) {
+      byUrl.set(key, {
+        title: candidate.title,
+        url: candidate.url,
+        sourceNames: [candidate.sourceName || sourceNameFromUrl(candidate.url)],
+        sourceTypes: [candidate.sourceType],
+        score: candidate.score,
+        mentions: 1,
+      })
+      continue
+    }
+
+    const preferred =
+      (candidate.score ?? -1) > (existing.score ?? -1) ? candidate : existing
+    existing.title = preferred.title
+    existing.url = preferred.url
+
+    const sourceName = candidate.sourceName || sourceNameFromUrl(candidate.url)
+    if (!existing.sourceNames.includes(sourceName)) {
+      existing.sourceNames.push(sourceName)
+    }
+
+    if (!existing.sourceTypes.includes(candidate.sourceType)) {
+      existing.sourceTypes.push(candidate.sourceType)
+    }
+
+    existing.mentions += 1
+    if (typeof candidate.score === 'number') {
+      existing.score = Math.max(
+        existing.score ?? candidate.score,
+        candidate.score,
+      )
+    }
+  }
+
+  const all = Array.from(byUrl.values()).sort((a, b) => {
+    const scoreA = typeof a.score === 'number' ? a.score : -1
+    const scoreB = typeof b.score === 'number' ? b.score : -1
+    if (scoreA !== scoreB) return scoreB - scoreA
+    if (a.mentions !== b.mentions) return b.mentions - a.mentions
+    return a.title.localeCompare(b.title, 'zh-CN')
+  })
+
+  const payload = {
+    date: params.date,
+    coverImage: params.coverImage || '',
+    coverAlt: params.coverAlt || `${params.date} 快知速览封面`,
+    candidateCount: Math.max(params.candidates.length, all.length),
+    featured: all.slice(0, 9),
+    all,
+  }
+
+  return yaml.dump(payload, { lineWidth: -1 })
+}
+
 async function shouldSkip(targetDir: string, force: boolean): Promise<boolean> {
   if (force) return false
 
@@ -287,7 +370,8 @@ async function shouldSkip(targetDir: string, force: boolean): Promise<boolean> {
     const count = files.filter((file) =>
       /^[0-9]{2}-.+\.mdx?$/.test(file),
     ).length
-    return count >= STORIES_PER_DAY
+    const hasDataYaml = files.includes('data.yaml')
+    return count >= STORIES_PER_DAY && hasDataYaml
   } catch {
     return false
   }
@@ -296,7 +380,9 @@ async function shouldSkip(targetDir: string, force: boolean): Promise<boolean> {
 async function cleanupExistingDailyFiles(targetDir: string): Promise<void> {
   try {
     const files = await readdir(targetDir)
-    const targets = files.filter((file) => /^[0-9]{2}-.+\.mdx?$/.test(file))
+    const targets = files.filter(
+      (file) => /^[0-9]{2}-.+\.mdx?$/.test(file) || file === 'data.yaml',
+    )
 
     await Promise.all(
       targets.map(async (file) => {
@@ -349,6 +435,7 @@ async function main(): Promise<void> {
 
   await mkdir(targetDir, { recursive: true })
   const usedNames = new Set<string>()
+  let leadCoverImage = ''
 
   for (const [index, story] of selectedStories.entries()) {
     const contexts = await getContextForStory(story, candidateByUrl)
@@ -358,7 +445,7 @@ async function main(): Promise<void> {
       article = await writeMdx(story, contexts)
     } catch (error) {
       console.warn(
-        `[digest] writeMdx fallback for \"${story.headline}\": ${error instanceof Error ? error.message : String(error)}`,
+        `[digest] writeMdx fallback for "${story.headline}": ${error instanceof Error ? error.message : String(error)}`,
       )
       article = buildFallbackArticle(story, contexts)
     }
@@ -382,7 +469,14 @@ async function main(): Promise<void> {
     })
 
     const heroImage =
-      coverByModel ?? article.heroImage ?? (await findFirstOgImage(sourceUrls))
+      coverByModel?.compressedUrl ??
+      article.heroImage ??
+      (await findFirstOgImage(sourceUrls))
+    const heroImageOriginal = coverByModel?.originalUrl
+
+    if (index === 0 && heroImage) {
+      leadCoverImage = heroImage
+    }
 
     const baseSlug = slugify(article.title)
     let finalSlug = baseSlug
@@ -407,12 +501,23 @@ async function main(): Promise<void> {
       sources,
       candidateItems: candidateItemsForDay,
       heroImage,
+      heroImageOriginal,
       bodyMarkdown: article.bodyMarkdown,
     })
 
     await writeFile(outputPath, mdx, 'utf-8')
     console.log(`[digest] wrote ${path.relative(process.cwd(), outputPath)}`)
   }
+
+  const dataYamlContent = buildDayDataYaml({
+    date,
+    candidates: scored,
+    coverImage: leadCoverImage,
+    coverAlt: `${date} 快知速览封面`,
+  })
+  const dataYamlPath = path.join(targetDir, 'data.yaml')
+  await writeFile(dataYamlPath, dataYamlContent, 'utf-8')
+  console.log(`[digest] wrote ${path.relative(process.cwd(), dataYamlPath)}`)
 
   console.log(`[digest] completed ${date} with ${STORIES_PER_DAY} stories`)
 }

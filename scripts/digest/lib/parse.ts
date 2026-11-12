@@ -27,7 +27,9 @@ function stripHtml(value: string): string {
 function getPublishedAt(raw?: string): string {
   if (!raw) return new Date().toISOString()
   const parsed = Date.parse(raw)
-  return Number.isNaN(parsed) ? new Date().toISOString() : new Date(parsed).toISOString()
+  return Number.isNaN(parsed)
+    ? new Date().toISOString()
+    : new Date(parsed).toISOString()
 }
 
 export function parseRssFeed(xml: string, baseUrl?: string): ParsedRssItem[] {
@@ -86,7 +88,10 @@ function truncate(value: string, maxChars = MAX_ARTICLE_CONTEXT_CHARS): string {
   return `${value.slice(0, maxChars)}...`
 }
 
-export function extractArticleText(html: string, pageUrl: string): ArticleContext {
+export function extractArticleText(
+  html: string,
+  pageUrl: string,
+): ArticleContext {
   try {
     const dom = new JSDOM(html, { url: pageUrl })
     const parsed = new Readability(dom.window.document).parse()

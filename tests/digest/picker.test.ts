@@ -74,7 +74,9 @@ describe('selectStoriesByAttention', () => {
     expect(headlines).toContain('OpenAI major release')
     expect(headlines).toContain('Anthropic policy change')
 
-    const openAiStory = stories.find((story) => story.headline === 'OpenAI major release')
+    const openAiStory = stories.find(
+      (story) => story.headline === 'OpenAI major release',
+    )
     expect(openAiStory?.relatedUrls).toContain('https://openai.com/a')
     expect(openAiStory?.relatedUrls).toContain('https://example.com/a2')
   })

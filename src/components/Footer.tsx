@@ -1,76 +1,101 @@
-import { useState } from 'react'
+import { Link } from '@tanstack/react-router'
+import {
+  Bookmark,
+  Compass,
+  Cpu,
+  ExternalLink,
+  Globe,
+  Layers,
+  Sparkles,
+} from 'lucide-react'
+import {
+  SITE_DESCRIPTION,
+  SITE_NAME,
+  SITE_NAME_EN,
+  SITE_SUBTITLE,
+} from '#/lib/site'
 
 export default function Footer() {
   const year = new Date().getFullYear()
-  const [email, setEmail] = useState('')
-  const [submitted, setSubmitted] = useState(false)
+
+  const categories = [
+    { label: 'AI 前沿', icon: Sparkles, desc: '大模型与智能系统' },
+    { label: '开源开发', icon: Cpu, desc: '技术架构与工程' },
+    { label: '商业科技', icon: Globe, desc: '产业格局与财报' },
+    { label: '创新产品', icon: Compass, desc: 'Product Hunt 精选' },
+    { label: '深度观察', icon: Layers, desc: '一线深度剖析' },
+  ]
 
   return (
-    <footer className="mx-auto mt-12 w-full max-w-5xl px-4 pb-10 sm:px-6 lg:px-8">
-      <section className="rounded-2xl border border-emerald-200/70 bg-gradient-to-br from-white to-emerald-50/70 p-6 text-center shadow-sm sm:p-8">
-        <h3 className="font-serif text-2xl font-bold text-slate-900">
-          订阅AI资讯速览
-        </h3>
-        <p className="mt-2 text-sm text-slate-600">
-          英文一手信源，AI行业内参。
-        </p>
+    <footer className="mx-auto mt-14 w-full max-w-5xl px-4 pb-12 sm:px-6 lg:px-8">
+      {/* Brand & Overview Section */}
+      <section className="relative overflow-hidden rounded-3xl border border-emerald-200/60 bg-gradient-to-br from-white via-emerald-50/30 to-teal-50/40 p-6 shadow-sm sm:p-8">
+        <div className="flex flex-col gap-6 md:flex-row md:items-start md:justify-between">
+          <div className="max-w-md">
+            <div className="flex items-center gap-2">
+              <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-emerald-700 text-white shadow-sm">
+                <Bookmark size={16} />
+              </span>
+              <h3 className="font-serif text-xl font-bold tracking-tight text-slate-900 sm:text-2xl">
+                {SITE_NAME}
+                <span className="ml-2 font-mono text-xs font-normal text-emerald-700">
+                  {SITE_NAME_EN}
+                </span>
+              </h3>
+            </div>
+            <p className="mt-2.5 text-sm leading-relaxed text-slate-600">
+              {SITE_DESCRIPTION}
+            </p>
+            <p className="mt-1 text-xs text-slate-400">{SITE_SUBTITLE}</p>
+          </div>
 
-        <form
-          className="mx-auto mt-5 flex w-full max-w-lg flex-col gap-2 sm:flex-row"
-          onSubmit={(event) => {
-            event.preventDefault()
-            setSubmitted(true)
-          }}
-        >
-          <input
-            type="email"
-            placeholder="your@email.com"
-            value={email}
-            onChange={(event) => {
-              setSubmitted(false)
-              setEmail(event.target.value)
-            }}
-            aria-label="Email"
-            required
-            className="h-11 flex-1 rounded-xl border border-slate-300 bg-white px-4 text-sm text-slate-700 outline-none transition focus:border-emerald-500 focus:ring-2 focus:ring-emerald-100"
-          />
-          <button
-            type="submit"
-            className="h-11 rounded-xl bg-emerald-700 px-5 text-sm font-semibold text-white transition hover:bg-emerald-800"
-          >
-            订阅
-          </button>
-        </form>
+          <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-3">
+            {categories.map((cat) => {
+              const Icon = cat.icon
+              return (
+                <div
+                  key={cat.label}
+                  className="flex items-center gap-2 rounded-xl border border-emerald-100/80 bg-white/80 px-3 py-2 text-xs shadow-xs"
+                >
+                  <Icon size={14} className="text-emerald-700 shrink-0" />
+                  <div>
+                    <p className="font-medium text-slate-800">{cat.label}</p>
+                    <p className="text-[10px] text-slate-400">{cat.desc}</p>
+                  </div>
+                </div>
+              )
+            })}
+          </div>
+        </div>
 
-        {submitted ? (
-          <p className="mt-3 text-sm text-emerald-700">
-            已记录，后续可接入订阅服务。
-          </p>
-        ) : null}
+        <div className="mt-6 flex flex-wrap items-center justify-between gap-4 border-t border-emerald-100/70 pt-4 text-xs text-slate-500">
+          <div className="flex items-center gap-1.5">
+            <span className="inline-block h-2 w-2 rounded-full bg-emerald-500 animate-pulse" />
+            <span>信源每日自动化采集去重 · 保持客观中立</span>
+          </div>
+          <div className="flex flex-wrap items-center gap-4">
+            <Link to="/digest" className="transition hover:text-emerald-800">
+              往期速览
+            </Link>
+            <Link to="/about" className="transition hover:text-emerald-800">
+              筛选方法论
+            </Link>
+            <a
+              href="https://github.com"
+              target="_blank"
+              rel="noreferrer noopener"
+              className="inline-flex items-center gap-1 transition hover:text-emerald-800"
+            >
+              <span>信源库</span>
+              <ExternalLink size={11} />
+            </a>
+          </div>
+        </div>
       </section>
 
-      <nav className="mt-5 flex flex-wrap items-center justify-center gap-x-3 gap-y-2 text-xs text-slate-500">
-        <a href="/digest" className="transition hover:text-slate-800">
-          存档
-        </a>
-        <span>·</span>
-        <span>公众号</span>
-        <span>·</span>
-        <a href="/digest" className="transition hover:text-slate-800">
-          RSS
-        </a>
-        <span>·</span>
-        <a href="/about" className="transition hover:text-slate-800">
-          方法论
-        </a>
-        <span>·</span>
-        <a href="/digest" className="transition hover:text-slate-800">
-          更新日志
-        </a>
-      </nav>
-
-      <p className="mt-2 text-center text-xs text-slate-500">
-        © {year} AI资讯速览
+      {/* Copyright */}
+      <p className="mt-6 text-center font-mono text-xs text-slate-400">
+        © {year} {SITE_NAME} · 一手信源如实呈现
       </p>
     </footer>
   )

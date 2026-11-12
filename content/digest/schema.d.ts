@@ -43,6 +43,7 @@ export interface DigestPostFrontmatter {
   why?: string
   candidateCount?: number
   heroImage?: string
+  heroImageOriginal?: string
   sources?: DigestFrontmatterSource[]
   sourceDate?: string
   candidateItems?: DigestCandidateItem[]

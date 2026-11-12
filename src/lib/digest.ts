@@ -58,7 +58,7 @@ function loadYamlObject(rawInput: unknown): Record<string, unknown> | null {
   const raw =
     typeof rawInput === 'string'
       ? rawInput
-      : ((rawInput as { default?: string })?.default ?? '')
+      : ((rawInput as { default?: string }).default ?? '')
 
   if (!raw.trim()) return null
 

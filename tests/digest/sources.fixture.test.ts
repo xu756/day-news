@@ -1,7 +1,10 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { SOURCES } from '../../scripts/digest/sources'
 
-const RSS_TEMPLATE = (title: string, link: string) => `<?xml version="1.0" encoding="UTF-8"?>
+const RSS_TEMPLATE = (
+  title: string,
+  link: string,
+) => `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
   <channel>
     <title>AI Feed</title>
@@ -55,13 +58,59 @@ function mockResponse(url: string): Response {
   }
 
   const rssTitleBySource: Array<[string, string, string]> = [
-    ['openai.com', 'OpenAI launches new model', 'https://openai.com/news/new-model'],
-    ['anthropic.com', 'Anthropic posts safety update', 'https://www.anthropic.com/news/safety-update'],
-    ['blog.google', 'Google AI ships major release', 'https://blog.google/technology/ai/example'],
-    ['deepmind.google', 'DeepMind announces benchmark', 'https://deepmind.google/discover/blog/example'],
-    ['techcrunch.com', 'TechCrunch AI story', 'https://techcrunch.com/ai-story'],
-    ['theverge.com', 'The Verge AI story', 'https://www.theverge.com/ai-story'],
-    ['technologyreview.com', 'MIT Technology Review AI story', 'https://www.technologyreview.com/ai-story'],
+    [
+      'openai.com',
+      'OpenAI launches new model',
+      'https://openai.com/news/new-model',
+    ],
+    [
+      'anthropic.com',
+      'Anthropic posts safety update',
+      'https://www.anthropic.com/news/safety-update',
+    ],
+    [
+      'blog.google',
+      'Google AI ships major release',
+      'https://blog.google/technology/ai/example',
+    ],
+    [
+      'deepmind.google',
+      'DeepMind announces benchmark',
+      'https://deepmind.google/discover/blog/example',
+    ],
+    [
+      'github.blog',
+      'GitHub announces new features',
+      'https://github.blog/example',
+    ],
+    [
+      'techcrunch.com',
+      'TechCrunch Tech story',
+      'https://techcrunch.com/tech-story',
+    ],
+    [
+      'theverge.com',
+      'The Verge Tech story',
+      'https://www.theverge.com/tech-story',
+    ],
+    [
+      'arstechnica.com',
+      'Ars Technica Tech story',
+      'https://arstechnica.com/tech-story',
+    ],
+    ['wired.com', 'Wired Tech story', 'https://wired.com/tech-story'],
+    [
+      'technologyreview.com',
+      'MIT Technology Review story',
+      'https://www.technologyreview.com/tech-story',
+    ],
+    ['solidot.org', 'Solidot open source story', 'https://solidot.org/story'],
+    [
+      'producthunt.com',
+      'Product Hunt daily top product',
+      'https://www.producthunt.com/posts/example',
+    ],
+    ['sspai.com', 'Sspai digital article', 'https://sspai.com/post/example'],
   ]
 
   for (const [host, title, link] of rssTitleBySource) {

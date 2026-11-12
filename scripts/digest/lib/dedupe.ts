@@ -80,7 +80,8 @@ export function tokenizeTitle(normalizedTitle: string): string[] {
 }
 
 export function extractEntities(title: string): string[] {
-  const matches = title.match(/[A-Z][A-Za-z0-9\-]{1,}(?:\s+[A-Z][A-Za-z0-9\-]{1,})*/g) ?? []
+  const matches =
+    title.match(/[A-Z][A-Za-z0-9-]{1,}(?:\s+[A-Z][A-Za-z0-9-]{1,})*/g) ?? []
   const cleaned = matches
     .map((value) => value.trim())
     .filter((value) => value.length >= 3 && value.toLowerCase() !== 'ai')
@@ -88,7 +89,10 @@ export function extractEntities(title: string): string[] {
   return [...new Set(cleaned)]
 }
 
-export function jaccardSimilarity(tokensA: string[], tokensB: string[]): number {
+export function jaccardSimilarity(
+  tokensA: string[],
+  tokensB: string[],
+): number {
   if (tokensA.length === 0 || tokensB.length === 0) return 0
   const setA = new Set(tokensA)
   const setB = new Set(tokensB)
@@ -108,7 +112,7 @@ function levenshteinDistance(a: string, b: string): number {
   if (b.length === 0) return a.length
 
   const matrix = Array.from({ length: a.length + 1 }, (_, rowIndex) =>
-    Array.from({ length: b.length + 1 }, (_, colIndex) => {
+    Array.from({ length: b.length + 1 }, (_unused, colIndex) => {
       if (rowIndex === 0) return colIndex
       if (colIndex === 0) return rowIndex
       return 0
@@ -132,7 +136,11 @@ function levenshteinDistance(a: string, b: string): number {
 export function titleSimilarity(a: CandidateItem, b: CandidateItem): number {
   const tokenScore = jaccardSimilarity(a.tokens, b.tokens)
 
-  const maxLength = Math.max(a.normalizedTitle.length, b.normalizedTitle.length, 1)
+  const maxLength = Math.max(
+    a.normalizedTitle.length,
+    b.normalizedTitle.length,
+    1,
+  )
   const distance = levenshteinDistance(a.normalizedTitle, b.normalizedTitle)
   const editScore = 1 - distance / maxLength
 

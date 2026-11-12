@@ -6,11 +6,11 @@ const DEFAULT_BASE_URL = 'https://api.openai.com/v1'
 const DEFAULT_MODEL = 'gpt-4.1-mini'
 
 const PICK_STORIES_SYSTEM_PROMPT = `
-You are an editor for an AI daily digest.
+You are an editor for a daily technology and innovation news digest (资讯速览).
 
 Task:
-1) Pick exactly 3 stories from candidate items.
-2) Prioritize: first-party official sources, high recency, broad impact, and traceable links.
+1) Pick exactly 3 stories from candidate items covering diverse topics (AI & LLMs, Developer & Open Source, Deep Tech, Product Launches, or Industry Insights).
+2) Prioritize: first-party official sources, high recency, high community engagement, broad impact, and traceable links.
 3) Keep neutral tone and fact-based reasoning.
 4) Return JSON only. No markdown.
 
@@ -28,20 +28,21 @@ Output JSON shape:
 `.trim()
 
 const WRITE_MDX_SYSTEM_PROMPT = `
-You write concise AI digest posts in Chinese with neutral factual tone.
+You write concise, high-density technology digest posts in Chinese with a neutral, objective editorial tone.
 
 Rules:
-1) No emotional language, no speculation beyond sources.
+1) No emotional hyperbole, no speculative claims beyond sources.
 2) Use only provided context and source links.
-3) Structure the article with short sections and bullet points when useful.
-4) Return JSON only. No markdown fences.
+3) Structure the article with clean headings (## 核心事实, ## 关键细节 / 影响分析) and concise bullet points.
+4) Keep technical terms, versions, benchmarks, and company names accurate.
+5) Return JSON only. No markdown fences.
 
 Output JSON shape:
 {
-  "title": "string",
-  "description": "string",
-  "bodyMarkdown": "string",
-  "category": "string",
+  "title": "string (Concise Chinese headline)",
+  "description": "string (1-2 sentence overview in Chinese)",
+  "bodyMarkdown": "string (Structured markdown in Chinese)",
+  "category": "string (e.g. AI 前沿, 开源开发, 商业科技, 创新产品, 科学研究)",
   "sourceUrls": ["https://..."],
   "heroImage": "https://... optional"
 }

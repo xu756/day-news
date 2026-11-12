@@ -1,66 +1,46 @@
 import { Link } from '@tanstack/react-router'
-import { Languages, Search } from 'lucide-react'
-import { useState } from 'react'
+import { Calendar, Compass, Newspaper } from 'lucide-react'
+import { SITE_NAME, SITE_NAME_EN } from '#/lib/site'
 
 export default function Header() {
-  const [showQr, setShowQr] = useState(false)
-
   return (
     <header className="mx-auto w-full max-w-5xl px-4 pt-5 sm:px-6 lg:px-8">
       <nav className="relative flex items-center justify-between rounded-2xl border border-emerald-200/70 bg-white/85 px-4 py-3 shadow-sm backdrop-blur sm:px-5">
         <Link
           to="/digest"
-          className="font-serif text-xl font-bold tracking-wide text-emerald-800"
+          className="flex items-center gap-2 transition hover:opacity-90"
         >
-          AI资讯速览
+          <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-emerald-700 text-white shadow-xs">
+            <Newspaper size={17} />
+          </span>
+          <div className="flex flex-col">
+            <span className="font-serif text-lg font-bold tracking-tight text-emerald-900 sm:text-xl">
+              {SITE_NAME}
+            </span>
+            <span className="hidden -mt-1 font-mono text-[10px] tracking-wider text-emerald-600/80 sm:inline">
+              {SITE_NAME_EN} · 全球科技前沿
+            </span>
+          </div>
         </Link>
 
-        <ul className="flex items-center gap-3 text-sm text-slate-600 sm:gap-5">
+        <ul className="flex items-center gap-2 text-xs sm:gap-4 sm:text-sm text-slate-600">
           <li>
             <Link
               to="/digest"
-              className="inline-flex items-center gap-1.5 transition hover:text-slate-900"
+              className="inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 transition hover:bg-slate-100 hover:text-slate-900"
             >
-              <Search size={14} />
-              搜索
+              <Calendar size={14} className="text-emerald-700" />
+              <span>今日速览</span>
             </Link>
           </li>
           <li>
-            <Link to="/about" className="transition hover:text-slate-900">
-              方法论
+            <Link
+              to="/about"
+              className="inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 transition hover:bg-slate-100 hover:text-slate-900"
+            >
+              <Compass size={14} className="text-emerald-700" />
+              <span>方法论</span>
             </Link>
-          </li>
-          <li className="relative">
-            <button
-              type="button"
-              className="transition hover:text-slate-900"
-              onClick={() => setShowQr((open) => !open)}
-            >
-              公众号
-            </button>
-            {showQr ? (
-              <div
-                role="dialog"
-                aria-label="公众号二维码"
-                className="absolute right-0 top-8 z-50 rounded-xl border border-slate-200 bg-white p-3 text-center shadow-xl"
-              >
-                <p className="mb-2 text-xs text-slate-500">微信扫码关注</p>
-                <img
-                  className="h-36 w-36 rounded-md object-cover"
-                  src="/tanstack-circle-logo.png"
-                  alt="公众号二维码"
-                />
-              </div>
-            ) : null}
-          </li>
-          <li>
-            <a
-              href="/digest"
-              className="inline-flex items-center gap-1.5 transition hover:text-slate-900"
-            >
-              <Languages size={14} />
-              English
-            </a>
           </li>
         </ul>
       </nav>

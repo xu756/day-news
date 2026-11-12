@@ -9,7 +9,7 @@ import {
   getDigestDays,
   getSourcesForDay,
 } from '#/lib/digest'
-import { SITE_URL } from '#/lib/site'
+import { SITE_NAME, SITE_URL } from '#/lib/site'
 import { MDXContent } from '@content-collections/mdx/react'
 import {
   Link,
@@ -166,8 +166,8 @@ export const Route = createFileRoute('/digest/$slug')({
         { rel: 'canonical', href: `${SITE_URL}/digest/${canonicalSlug}` },
       ],
       meta: [
-        { title: `${title} | AI资讯速览` },
-        { name: 'description', content: description || `${day} AI资讯速览` },
+        { title: `${title} | ${SITE_NAME}` },
+        { name: 'description', content: description || `${day} ${SITE_NAME}` },
         {
           property: 'og:image',
           content: image.startsWith('http') ? image : `${SITE_URL}${image}`,
@@ -272,12 +272,46 @@ function DigestPost() {
               delayMs={Math.min(80 + index * 90, 620)}
             >
               <article className="rounded-3xl border border-slate-200 bg-white p-5 shadow-sm sm:p-7">
+                <div className="mb-3 flex items-center gap-2">
+                  <span className="rounded-md border border-emerald-200/80 bg-emerald-50 px-2.5 py-0.5 text-xs font-medium text-emerald-800">
+                    {post.category}
+                  </span>
+                </div>
+
                 <h2 className="flex items-start gap-3 text-xl font-bold text-slate-900 sm:text-2xl">
                   <span className="mt-0.5 w-10 shrink-0 font-mono text-2xl text-amber-700 sm:text-3xl">
                     {String(index + 1).padStart(2, '0')}
                   </span>
                   <span>{post.title}</span>
                 </h2>
+
+                {post.heroImage ? (
+                  <div className="group relative mt-4 overflow-hidden rounded-2xl border border-slate-100 shadow-xs">
+                    {post.heroImageOriginal ? (
+                      <a
+                        href={post.heroImageOriginal}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="block cursor-zoom-in"
+                        title="点击查看高清原图"
+                      >
+                        <img
+                          src={post.heroImage}
+                          alt={post.title}
+                          className="aspect-[16/9] max-h-96 w-full object-cover transition duration-300 group-hover:scale-[1.01]"
+                          loading="lazy"
+                        />
+                      </a>
+                    ) : (
+                      <img
+                        src={post.heroImage}
+                        alt={post.title}
+                        className="aspect-[16/9] max-h-96 w-full object-cover"
+                        loading="lazy"
+                      />
+                    )}
+                  </div>
+                ) : null}
 
                 <p className="mt-4 text-sm leading-7 text-slate-700 sm:text-base">
                   <strong className="mr-1 text-slate-900">

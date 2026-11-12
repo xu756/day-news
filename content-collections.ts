@@ -17,6 +17,7 @@ const digest = defineCollection({
     candidateCount: z.number().int().positive().optional(),
     content: z.string(),
     heroImage: z.string().optional(),
+    heroImageOriginal: z.string().optional(),
     sourceUrls: z.array(z.string().url()),
     sources: z
       .array(

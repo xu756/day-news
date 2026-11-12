@@ -8,7 +8,9 @@ const ONE_DAY_MS = 24 * 60 * 60 * 1000
 function toIsoDate(raw?: string): string {
   if (!raw) return new Date().toISOString()
   const timestamp = Date.parse(raw)
-  return Number.isNaN(timestamp) ? new Date().toISOString() : new Date(timestamp).toISOString()
+  return Number.isNaN(timestamp)
+    ? new Date().toISOString()
+    : new Date(timestamp).toISOString()
 }
 
 type RssSourceConfig = {
@@ -21,7 +23,8 @@ type RssSourceConfig = {
 
 function sortByPublishedAtDesc(items: SourceItem[]): SourceItem[] {
   return [...items].sort(
-    (a, b) => new Date(b.publishedAt).valueOf() - new Date(a.publishedAt).valueOf(),
+    (a, b) =>
+      new Date(b.publishedAt).valueOf() - new Date(a.publishedAt).valueOf(),
   )
 }
 
@@ -31,14 +34,18 @@ function rssSource(config: RssSourceConfig): SourceConfig {
     name: config.name,
     type: config.type,
     fetchLatest: async () => {
-      const { text, url } = await fetchFirstSuccessfulText(config.feedUrls, undefined, {
-        timeoutMs: 15000,
-        retries: 2,
-      })
+      const { text, url } = await fetchFirstSuccessfulText(
+        config.feedUrls,
+        undefined,
+        {
+          timeoutMs: 15000,
+          retries: 2,
+        },
+      )
       const parsed = parseRssFeed(text, url)
 
       return sortByPublishedAtDesc(
-        parsed.slice(0, config.limit ?? 20).map((entry) => ({
+        parsed.slice(0, config.limit ?? 25).map((entry) => ({
           title: entry.title,
           url: entry.url,
           publishedAt: entry.publishedAt,
@@ -61,23 +68,19 @@ type HackerNewsHit = {
 }
 
 const hackerNewsSource: SourceConfig = {
-  id: 'hn-ai',
+  id: 'hn-top',
   name: 'Hacker News',
   type: 'community',
   fetchLatest: async () => {
     const sinceEpochSeconds = Math.floor((Date.now() - ONE_DAY_MS) / 1000)
     const url =
-      `https://hn.algolia.com/api/v1/search_by_date?query=AI&` +
+      `https://hn.algolia.com/api/v1/search_by_date?` +
       `tags=story&numericFilters=created_at_i>${sinceEpochSeconds}&hitsPerPage=80`
 
-    const payload = await fetchJson<{ hits: HackerNewsHit[] }>(
-      url,
-      undefined,
-      {
-        timeoutMs: 12000,
-        retries: 2,
-      },
-    )
+    const payload = await fetchJson<{ hits: HackerNewsHit[] }>(url, undefined, {
+      timeoutMs: 12000,
+      retries: 2,
+    })
 
     const items: SourceItem[] = []
     for (const hit of payload.hits) {
@@ -85,7 +88,8 @@ const hackerNewsSource: SourceConfig = {
       if (!title) continue
 
       const canonicalUrl =
-        hit.url?.trim() || `https://news.ycombinator.com/item?id=${hit.objectID}`
+        hit.url?.trim() ||
+        `https://news.ycombinator.com/item?id=${hit.objectID}`
 
       items.push({
         title,
@@ -104,7 +108,7 @@ const hackerNewsSource: SourceConfig = {
         const bHeat = (b.hnPoints ?? 0) * 2 + (b.hnComments ?? 0) * 3
         return bHeat - aHeat
       })
-      .slice(0, 20)
+      .slice(0, 25)
   },
 }
 
@@ -166,12 +170,16 @@ const huggingFaceSource: SourceConfig = {
   },
 }
 
+// 1. Official AI & Tech Blogs
 const officialSources: SourceConfig[] = [
   rssSource({
     id: 'openai-news',
     name: 'OpenAI Blog',
     type: 'official',
-    feedUrls: ['https://openai.com/news/rss.xml', 'https://openai.com/blog/rss.xml'],
+    feedUrls: [
+      'https://openai.com/news/rss.xml',
+      'https://openai.com/blog/rss.xml',
+    ],
   }),
   rssSource({
     id: 'anthropic-news',
@@ -186,7 +194,10 @@ const officialSources: SourceConfig[] = [
     id: 'google-ai-blog',
     name: 'Google AI Blog',
     type: 'official',
-    feedUrls: ['https://blog.google/technology/ai/rss/', 'https://blog.google/rss/'],
+    feedUrls: [
+      'https://blog.google/technology/ai/rss/',
+      'https://blog.google/rss/',
+    ],
   }),
   rssSource({
     id: 'deepmind-blog',
@@ -197,38 +208,95 @@ const officialSources: SourceConfig[] = [
       'https://deepmind.google/discover/rss.xml',
     ],
   }),
+  rssSource({
+    id: 'github-blog',
+    name: 'GitHub Blog',
+    type: 'official',
+    feedUrls: ['https://github.blog/feed/'],
+  }),
+  rssSource({
+    id: 'github-changelog',
+    name: 'GitHub Changelog',
+    type: 'official',
+    feedUrls: ['https://github.blog/changelog/feed/'],
+  }),
 ]
 
+// 2. Global Tech & Industry Media
 const mediaSources: SourceConfig[] = [
   rssSource({
-    id: 'techcrunch-ai',
-    name: 'TechCrunch AI',
-    type: 'media',
-    feedUrls: ['https://techcrunch.com/category/artificial-intelligence/feed/'],
-  }),
-  rssSource({
-    id: 'the-verge-ai',
-    name: 'The Verge AI',
+    id: 'techcrunch',
+    name: 'TechCrunch',
     type: 'media',
     feedUrls: [
-      'https://www.theverge.com/rss/ai-artificial-intelligence/index.xml',
-      'https://www.theverge.com/artificial-intelligence/rss/index.xml',
+      'https://techcrunch.com/feed/',
+      'https://techcrunch.com/category/artificial-intelligence/feed/',
     ],
+  }),
+  rssSource({
+    id: 'the-verge',
+    name: 'The Verge',
+    type: 'media',
+    feedUrls: [
+      'https://www.theverge.com/rss/index.xml',
+      'https://www.theverge.com/rss/ai-artificial-intelligence/index.xml',
+    ],
+  }),
+  rssSource({
+    id: 'ars-technica',
+    name: 'Ars Technica',
+    type: 'media',
+    feedUrls: ['https://feeds.arstechnica.com/arstechnica/index'],
+  }),
+  rssSource({
+    id: 'wired',
+    name: 'Wired',
+    type: 'media',
+    feedUrls: ['https://www.wired.com/feed/rss'],
+  }),
+  rssSource({
+    id: 'mit-tech-review',
+    name: 'MIT Technology Review',
+    type: 'media',
+    feedUrls: [
+      'https://www.technologyreview.com/feed/',
+      'https://www.technologyreview.com/topic/artificial-intelligence/feed',
+    ],
+  }),
+  rssSource({
+    id: 'solidot',
+    name: 'Solidot 奇客',
+    type: 'media',
+    feedUrls: ['https://www.solidot.org/index.rss'],
   }),
 ]
 
-const fallbackMediaSource: SourceConfig = rssSource({
-  id: 'mit-tech-review-ai',
-  name: 'MIT Technology Review (AI)',
-  type: 'media',
-  feedUrls: ['https://www.technologyreview.com/topic/artificial-intelligence/feed'],
-})
+// 3. Products & Innovation
+const productSources: SourceConfig[] = [
+  rssSource({
+    id: 'product-hunt',
+    name: 'Product Hunt',
+    type: 'product',
+    feedUrls: ['https://www.producthunt.com/feed'],
+  }),
+]
+
+// 4. Community & Life
+const communitySources: SourceConfig[] = [
+  hackerNewsSource,
+  rssSource({
+    id: 'sspai',
+    name: '少数派 sspai',
+    type: 'community',
+    feedUrls: ['https://sspai.com/feed'],
+  }),
+]
 
 export const SOURCES: SourceConfig[] = [
   ...officialSources,
   ...mediaSources,
-  fallbackMediaSource,
-  hackerNewsSource,
+  ...productSources,
+  ...communitySources,
   huggingFaceSource,
 ]
 

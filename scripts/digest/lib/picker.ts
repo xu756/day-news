@@ -6,13 +6,41 @@ const MAX_RELATED_URLS = 8
 function inferCategory(item: CandidateItem): string {
   const title = item.title.toLowerCase()
 
+  if (item.sourceType === 'product') {
+    return 'Product Discovery'
+  }
+
+  if (item.sourceType === 'papers') {
+    return 'Research'
+  }
+
+  if (
+    /ai|llm|gpt|claude|gemini|deepseek|model|agent|neural|machine learning|openai|anthropic/.test(
+      title,
+    )
+  ) {
+    return 'AI Frontier'
+  }
+
+  if (
+    /github|git|rust|python|typescript|linux|kernel|vulnerability|security|database|api|code|dev|open source/.test(
+      title,
+    )
+  ) {
+    return 'Developer & Open Source'
+  }
+
+  if (
+    /funding|raise|valuation|partnership|investment|nvidia|tsmc|chips|antitrust/.test(
+      title,
+    )
+  ) {
+    return 'Industry & Finance'
+  }
+
   if (item.sourceType === 'official') {
     if (/policy|war|government|regulat|pentagon|defense|security/.test(title)) {
       return 'Policy & Defense'
-    }
-
-    if (/funding|raise|valuation|partnership|investment/.test(title)) {
-      return 'Industry & Finance'
     }
 
     if (/model|launch|release|agent|api|feature|product/.test(title)) {
@@ -23,14 +51,13 @@ function inferCategory(item: CandidateItem): string {
   }
 
   if (item.sourceType === 'media') return 'Industry'
-  if (item.sourceType === 'papers') return 'Research'
   return 'Community'
 }
 
 function buildWhy(item: CandidateItem, relatedCount: number): string {
   const reasons: string[] = []
 
-  reasons.push('基于英文一手信源抓取并去重后进入候选')
+  reasons.push('基于多源一手信源抓取并去重后进入候选')
 
   if ((item.clusterSize ?? 1) > 1) {
     reasons.push(`同主题多源交叉（${item.clusterSize} 条）`)
@@ -38,7 +65,7 @@ function buildWhy(item: CandidateItem, relatedCount: number): string {
 
   if ((item.hnPoints ?? 0) > 0 || (item.hnComments ?? 0) > 0) {
     reasons.push(
-      `HN 热度 ${item.hnPoints ?? 0} points / ${item.hnComments ?? 0} comments`,
+      `热度 ${item.hnPoints ?? 0} points / ${item.hnComments ?? 0} comments`,
     )
   }
 
