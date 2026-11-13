@@ -694,7 +694,7 @@ all:
       - media
     score: 54.62
     mentions: 1
-  - title: 'Review: Apple''s M6 iMac is pricey, but it''s still a good choice for a clean desk'
+  - title: "Review: Apple's M6 iMac is pricey, but it's still a good choice for a clean desk"
     url: https://arstechnica.com/features/2026/11/review-apples-m6-imac-is-pricey-but-its-still-a-good-choice-for-a-clean-desk/
     sourceNames:
       - Ars Technica
@@ -1270,7 +1270,7 @@ all:
       - community
     score: 46.48
     mentions: 1
-  - title: 'Microsoft is retiring SMS and voice MFA: here''s what you need to know'
+  - title: "Microsoft is retiring SMS and voice MFA: here's what you need to know"
     url: https://resilientsecurity.be/microsoft-is-retiring-sms-and-voice-mfa-heres-what-you-need-to-know/
     sourceNames:
       - Hacker News
@@ -1278,7 +1278,7 @@ all:
       - community
     score: 46.44
     mentions: 1
-  - title: 'Show HN: MudGym''s WebAssembly browser playground for AI agents in MUD2'
+  - title: "Show HN: MudGym's WebAssembly browser playground for AI agents in MUD2"
     url: https://mudgym.kingrolo.com
     sourceNames:
       - Hacker News

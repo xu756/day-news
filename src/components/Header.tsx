@@ -1,5 +1,6 @@
 import { Link } from '@tanstack/react-router'
-import { Calendar, Compass, Newspaper } from 'lucide-react'
+import { Archive, Newspaper, Sparkles } from 'lucide-react'
+import { CalendarPicker } from '#/components/CalendarPicker'
 import { SITE_NAME, SITE_NAME_EN } from '#/lib/site'
 
 export default function Header() {
@@ -7,7 +8,7 @@ export default function Header() {
     <header className="mx-auto w-full max-w-5xl px-4 pt-5 sm:px-6 lg:px-8">
       <nav className="relative flex items-center justify-between rounded-2xl border border-emerald-200/70 bg-white/85 px-4 py-3 shadow-sm backdrop-blur sm:px-5">
         <Link
-          to="/digest"
+          to="/"
           className="flex items-center gap-2 transition hover:opacity-90"
         >
           <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-emerald-700 text-white shadow-xs">
@@ -23,26 +24,26 @@ export default function Header() {
           </div>
         </Link>
 
-        <ul className="flex items-center gap-2 text-xs sm:gap-4 sm:text-sm text-slate-600">
-          <li>
-            <Link
-              to="/digest"
-              className="inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 transition hover:bg-slate-100 hover:text-slate-900"
-            >
-              <Calendar size={14} className="text-emerald-700" />
-              <span>今日速览</span>
-            </Link>
-          </li>
-          <li>
-            <Link
-              to="/about"
-              className="inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 transition hover:bg-slate-100 hover:text-slate-900"
-            >
-              <Compass size={14} className="text-emerald-700" />
-              <span>方法论</span>
-            </Link>
-          </li>
-        </ul>
+        <div className="flex items-center gap-2 text-xs sm:gap-3 sm:text-sm text-slate-600">
+          <Link
+            to="/"
+            className="hidden items-center gap-1.5 rounded-lg px-2.5 py-1.5 transition hover:bg-slate-100 hover:text-slate-900 sm:inline-flex"
+          >
+            <Sparkles size={14} className="text-emerald-700" />
+            <span>今日速览</span>
+          </Link>
+
+          <Link
+            to="/digest"
+            className="inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 transition hover:bg-slate-100 hover:text-slate-900"
+          >
+            <Archive size={14} className="text-emerald-700" />
+            <span>往期归档</span>
+          </Link>
+
+          {/* Calendar Picker dropdown */}
+          <CalendarPicker align="right" />
+        </div>
       </nav>
     </header>
   )

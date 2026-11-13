@@ -1,3 +1,5 @@
+import { CalendarPicker } from '#/components/CalendarPicker'
+import { FrontierRadar } from '#/components/FrontierRadar'
 import { MdxCallout } from '#/components/MdxCallout'
 import { MdxMetrics } from '#/components/MdxMetrics'
 import { RevealOnScroll } from '#/components/RevealOnScroll'
@@ -5,6 +7,7 @@ import type { DigestPost } from '#/lib/digest'
 import {
   findDigestDayBySlug,
   formatZhDateLabel,
+  getAdjacentDays,
   getDayConfig,
   getDigestDays,
   getSourcesForDay,
@@ -18,6 +21,7 @@ import {
   notFound,
   useLocation,
 } from '@tanstack/react-router'
+import { ChevronLeft, ChevronRight } from 'lucide-react'
 
 const DEFAULT_OG_IMAGE = '/images/lagoon-1.svg'
 
@@ -197,14 +201,56 @@ function DigestPost() {
     sourceSummary.all.map((item) => [normalizeUrl(item.url), item.title]),
   )
 
-  const featuredRemaining = sourceSummary.featured.slice(3)
   const related = getDigestDays()
     .filter((item) => item.day !== digestDay.day)
     .slice(0, 3)
+  const adjacent = getAdjacentDays(digestDay.day)
 
   return (
-    <div className="mx-auto w-full max-w-5xl px-4 pb-8 pt-8 sm:px-6 lg:px-8">
-      <header className="py-8 text-center sm:py-10">
+    <div className="mx-auto w-full max-w-5xl px-4 pb-8 pt-6 sm:px-6 lg:px-8">
+      {/* Top Date Navigation Bar with Calendar */}
+      <div className="mb-4 flex items-center justify-between rounded-2xl border border-emerald-100 bg-white/80 px-3.5 py-2 shadow-xs backdrop-blur">
+        {adjacent.prev ? (
+          <Link
+            to="/digest/$slug"
+            params={{ slug: adjacent.prev.day }}
+            className="inline-flex items-center gap-1 text-xs font-medium text-slate-600 transition hover:text-emerald-800"
+            title={`跳转至 ${adjacent.prev.day}`}
+          >
+            <ChevronLeft size={14} />
+            <span className="hidden sm:inline">前一期</span>
+            <span className="font-mono text-[11px] text-slate-400">
+              ({adjacent.prev.day.slice(5)})
+            </span>
+          </Link>
+        ) : (
+          <span className="text-xs text-slate-300">最早一期</span>
+        )}
+
+        <CalendarPicker currentDate={digestDay.day} align="center" />
+
+        {adjacent.next ? (
+          <Link
+            to="/digest/$slug"
+            params={{ slug: adjacent.next.day }}
+            className="inline-flex items-center gap-1 text-xs font-medium text-slate-600 transition hover:text-emerald-800"
+            title={`跳转至 ${adjacent.next.day}`}
+          >
+            <span className="hidden sm:inline">后一期</span>
+            <span className="font-mono text-[11px] text-slate-400">
+              ({adjacent.next.day.slice(5)})
+            </span>
+            <ChevronRight size={14} />
+          </Link>
+        ) : (
+          <span className="inline-flex items-center gap-1 text-xs font-medium text-emerald-700">
+            <span className="h-1.5 w-1.5 rounded-full bg-emerald-500 animate-pulse" />
+            <span>最新今日</span>
+          </span>
+        )}
+      </div>
+
+      <header className="py-6 text-center sm:py-8">
         <p className="inline-flex flex-wrap items-center justify-center gap-2 font-mono text-xs text-slate-500">
           <time>{formatZhDateLabel(digestDay.day)}</time>
           <span className="text-slate-300">|</span>
@@ -375,46 +421,14 @@ function DigestPost() {
           )
         })}
 
-        {featuredRemaining.length > 0 ? (
+        {/* Frontier Radar: Global Tech Frontier News Stream */}
+        {sourceSummary.all.length > 0 ? (
           <RevealOnScroll className="will-change-transform" delayMs={200}>
-            <section className="rounded-3xl border border-slate-200 bg-white p-4 shadow-sm sm:p-6">
-              {featuredRemaining.map((item, idx) => (
-                <article
-                  key={item.url}
-                  className="flex gap-3 border-t border-slate-100 py-3 first:border-t-0"
-                >
-                  <span className="w-8 shrink-0 font-mono text-2xl text-slate-300">
-                    {String(idx + 4).padStart(2, '0')}
-                  </span>
-
-                  <div className="min-w-0">
-                    <p className="text-base font-semibold leading-7 text-slate-900">
-                      <a
-                        href={item.url}
-                        target="_blank"
-                        rel="noreferrer noopener"
-                        className="transition hover:text-emerald-700"
-                      >
-                        {item.title}
-                      </a>
-                    </p>
-
-                    <p className="mt-1 text-sm text-slate-500">
-                      {item.sourceNames.join(' / ')}
-                      {' · '}
-                      <a
-                        href={item.url}
-                        target="_blank"
-                        rel="noreferrer noopener"
-                        className="rounded bg-slate-100 px-2 py-0.5 font-mono text-[11px] text-slate-500 transition hover:text-slate-700"
-                      >
-                        {domainFromUrl(item.url)}
-                      </a>
-                    </p>
-                  </div>
-                </article>
-              ))}
-            </section>
+            <FrontierRadar
+              candidates={sourceSummary.all}
+              slug={digestDay.lead.slug}
+              totalCount={sourceSummary.candidateCount}
+            />
           </RevealOnScroll>
         ) : null}
       </main>

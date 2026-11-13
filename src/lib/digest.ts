@@ -211,11 +211,42 @@ export function getDigestDays(): DigestDay[] {
 }
 
 export function findDigestDayBySlug(slug: string): DigestDay | null {
+  const days = getDigestDays()
   return (
-    getDigestDays().find((day) =>
-      day.posts.some((post) => post.slug === slug),
+    days.find(
+      (day) =>
+        day.day === slug ||
+        day.posts.some(
+          (post) =>
+            post.slug === slug ||
+            post.slug.startsWith(`${slug}/`) ||
+            post.slug.endsWith(`/${slug}`),
+        ),
     ) ?? null
   )
+}
+
+export function getAdjacentDays(currentDay: string): {
+  prev: DigestDay | null
+  next: DigestDay | null
+} {
+  const days = getDigestDays()
+  const currentIndex = days.findIndex((d) => d.day === currentDay)
+  if (currentIndex === -1) {
+    return { prev: null, next: null }
+  }
+
+  // days is sorted descending (newest first)
+  // next chronologically earlier (previous issue) is at index + 1
+  // chronologically later (newer issue) is at index - 1
+  return {
+    next: currentIndex > 0 ? days[currentIndex - 1] : null,
+    prev: currentIndex < days.length - 1 ? days[currentIndex + 1] : null,
+  }
+}
+
+export function getAllDigestDates(): string[] {
+  return getDigestDays().map((d) => d.day)
 }
 
 function asSourceRecord(

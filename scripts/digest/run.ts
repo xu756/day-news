@@ -12,7 +12,10 @@ import type { CandidateItem, SourceType } from './lib/types'
 import { fetchAllSources } from './sources'
 
 const DEFAULT_TIMEZONE = process.env.DIGEST_TIMEZONE || 'Asia/Shanghai'
-const STORIES_PER_DAY = 3
+const STORIES_PER_DAY = Math.max(
+  1,
+  Number.parseInt(process.env.DIGEST_STORIES_PER_DAY || '', 10) || 3,
+)
 
 type DigestSource = {
   name: string

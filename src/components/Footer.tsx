@@ -75,10 +75,7 @@ export default function Footer() {
           </div>
           <div className="flex flex-wrap items-center gap-4">
             <Link to="/digest" className="transition hover:text-emerald-800">
-              往期速览
-            </Link>
-            <Link to="/about" className="transition hover:text-emerald-800">
-              筛选方法论
+              往期历史速览
             </Link>
             <a
               href="https://github.com"

@@ -1,3 +1,4 @@
+import { CalendarPicker } from '#/components/CalendarPicker'
 import { RevealOnScroll } from '#/components/RevealOnScroll'
 import {
   formatZhDateLabel,
@@ -147,6 +148,10 @@ function DigestIndex() {
         <p className="mt-3 text-sm tracking-wide text-slate-500 sm:text-base">
           不喧哗，不夸张，多源聚合，去粗取精，一手出处如实呈现
         </p>
+
+        <div className="mt-6 flex items-center justify-center gap-3">
+          <CalendarPicker />
+        </div>
       </section>
 
       {digestDays.length === 0 ? (
