@@ -1,0 +1,1720 @@
+date: '2026-11-13'
+coverImage: https://github.blog/wp-content/uploads/2026/11/571554102-6349f5b6-b0b7-4130-9300-6d5d87e0b6e9_19d4ff.jpg
+coverAlt: 2026-11-13 快知速览封面
+candidateCount: 212
+featured:
+  - &ref_0
+    title: Secret scanning detects Cloudflare service tokens
+    url: https://github.blog/changelog/2026-11-12-secret-scanning-adds-a-detector-for-cloudflare
+    sourceNames:
+      - GitHub Changelog
+    sourceTypes:
+      - official
+    score: 70.86
+    mentions: 1
+  - &ref_1
+    title: 'Build once, run on any agent: A practical guide to agent skills'
+    url: https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/
+    sourceNames:
+      - GitHub Blog
+    sourceTypes:
+      - official
+    score: 70.36
+    mentions: 1
+  - &ref_2
+    title: Public monitoring alerts now have direct links
+    url: https://github.blog/changelog/2026-11-12-public-monitoring-alerts-now-have-direct-links
+    sourceNames:
+      - GitHub Changelog
+    sourceTypes:
+      - official
+    score: 70.25
+    mentions: 1
+  - &ref_3
+    title: Actions for ARM32 Linux & Windows retirement
+    url: https://github.blog/changelog/2026-11-12-actions-for-arm32-linux-windows-retirement
+    sourceNames:
+      - GitHub Changelog
+    sourceTypes:
+      - official
+    score: 70.15
+    mentions: 1
+  - &ref_4
+    title: 'GitHub availability report: October 2026'
+    url: https://github.blog/news-insights/company-news/github-availability-report-october-2026/
+    sourceNames:
+      - GitHub Blog
+    sourceTypes:
+      - official
+    score: 69.58
+    mentions: 1
+  - &ref_5
+    title: Google Search gets a major upgrade with Gemini 4 Hydrogen
+    url: https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/
+    sourceNames:
+      - Google AI Blog
+    sourceTypes:
+      - official
+    score: 69.05
+    mentions: 1
+  - &ref_6
+    title: Google’s new Gemini model is better at understanding complicated questions
+    url: https://www.theverge.com/ai-artificial-intelligence/1032505/google-search-ai-mode-gemini-4-hydrogen
+    sourceNames:
+      - The Verge
+    sourceTypes:
+      - media
+    score: 62.98
+    mentions: 1
+  - &ref_7
+    title: 'The Download: COP31’s climate challenge and the quest for immortality'
+    url: https://www.technologyreview.com/2026/11/12/1148444/the-download-cop31-climate-talks-cognitive-immortality/
+    sourceNames:
+      - MIT Technology Review
+    sourceTypes:
+      - media
+    score: 62.83
+    mentions: 1
+  - &ref_8
+    title: Google’s latest Search upgrade promises better answers to your most complicated questions
+    url: https://techcrunch.com/2026/11/12/googles-latest-search-upgrade-promises-better-answers-to-your-most-complicated-questions/
+    sourceNames:
+      - TechCrunch
+    sourceTypes:
+      - media
+    score: 61.37
+    mentions: 1
+all:
+  - *ref_0
+  - *ref_1
+  - *ref_2
+  - *ref_3
+  - *ref_4
+  - *ref_5
+  - *ref_6
+  - *ref_7
+  - *ref_8
+  - title: Issue types and fields are available for personal accounts
+    url: https://github.blog/changelog/2026-11-11-issue-types-and-fields-are-available-for-personal-accounts
+    sourceNames:
+      - GitHub Changelog
+    sourceTypes:
+      - official
+    score: 60.63
+    mentions: 1
+  - title: 'Try Tabletop: Customizable, collaborative spaces for groups to plan, play and do more together.'
+    url: https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/
+    sourceNames:
+      - Google AI Blog
+    sourceTypes:
+      - official
+    score: 59.26
+    mentions: 1
+  - title: Gemini 4 Carbon in GitHub Copilot
+    url: https://github.blog/changelog/2026-11-10-gemini-4-carbon-in-github-copilot
+    sourceNames:
+      - GitHub Changelog
+    sourceTypes:
+      - official
+    score: 59.23
+    mentions: 1
+  - title: 'Gemini Decisions API: Fast, calibrated multimodal decisions'
+    url: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/
+    sourceNames:
+      - Google AI Blog
+    sourceTypes:
+      - official
+    score: 59.06
+    mentions: 1
+  - title: Experience the art and legacy of Dr. Esther Mahlangu
+    url: https://blog.google/company-news/outreach-and-initiatives/arts-culture/esther-mahlangu/
+    sourceNames:
+      - Google AI Blog
+    sourceTypes:
+      - official
+    score: 58.73
+    mentions: 1
+  - title: 《Big Walk》开发商利用 AI 修 Bug 引起争议
+    url: https://www.solidot.org/story?sid=85869
+    sourceNames:
+      - Solidot 奇客
+    sourceTypes:
+      - media
+    score: 58
+    mentions: 1
+  - title: BMI 误判数百万人肥胖
+    url: https://www.solidot.org/story?sid=85871
+    sourceNames:
+      - Solidot 奇客
+    sourceTypes:
+      - media
+    score: 58
+    mentions: 1
+  - title: Nvidia privately confirmed it could track chips to fight smuggling, even as industry publicly questioned feasibility
+    url: https://www.technologyreview.com/2026/11/12/1148483/nvidia-chip-tracking/
+    sourceNames:
+      - MIT Technology Review
+    sourceTypes:
+      - media
+    score: 57.09
+    mentions: 1
+  - title: Whoop launched a social network where every user has a ‘verified heartbeat’
+    url: https://www.theverge.com/gadgets/1032630/whoop-humans-social-network
+    sourceNames:
+      - The Verge
+    sourceTypes:
+      - media
+    score: 57.07
+    mentions: 1
+  - title: Microsoft Outlook is still down
+    url: https://www.theverge.com/tech/1032226/microsoft-outlook-is-down
+    sourceNames:
+      - The Verge
+    sourceTypes:
+      - media
+    score: 57.01
+    mentions: 1
+  - title: Xbox owners are getting more customizations for backgrounds and the Guide menu
+    url: https://www.theverge.com/news/1032396/xbox-dashboard-guide-menu-right-side-background-shuffle-feature
+    sourceNames:
+      - The Verge
+    sourceTypes:
+      - media
+    score: 56.99
+    mentions: 1
+  - title: 《Python 之禅》作者 Tim Peters 去世
+    url: https://www.solidot.org/story?sid=85867
+    sourceNames:
+      - Solidot 奇客
+    sourceTypes:
+      - media
+    score: 56.93
+    mentions: 1
+  - title: '‘It’s a mistake’: reactions from tech leaders on Jensen Huang’s resignation'
+    url: https://www.theverge.com/tech/1032434/nvidia-jensen-huang-resignation-reactions
+    sourceNames:
+      - The Verge
+    sourceTypes:
+      - media
+    score: 56.83
+    mentions: 1
+  - title: Xbox announces Wolfenstein 3
+    url: https://www.theverge.com/news/1032431/xbox-bethesda-wolfenstein-3
+    sourceNames:
+      - The Verge
+    sourceTypes:
+      - media
+    score: 56.83
+    mentions: 1
+  - title: Humble Bundle redesign removes two-factor verification from settings
+    url: https://www.theverge.com/games/1032659/humble-bundle-redesign-two-factor-verification-security-settings
+    sourceNames:
+      - The Verge
+    sourceTypes:
+      - media
+    score: 56.81
+    mentions: 1
+  - title: Donald Trump really wants Tim Cook to run Nvidia
+    url: https://www.theverge.com/tech/1032774/president-donald-trump-tim-cook-nvidia-jensen-huang
+    sourceNames:
+      - The Verge
+    sourceTypes:
+      - media
+    score: 56.75
+    mentions: 1
+  - title: 用户抱怨难以在流媒体服务上找到想看的内容
+    url: https://www.solidot.org/story?sid=85874
+    sourceNames:
+      - Solidot 奇客
+    sourceTypes:
+      - media
+    score: 56.74
+    mentions: 1
+  - title: Here are the 25 original Xbox games you can now play on PC
+    url: https://www.theverge.com/games/1032321/microsoft-xbox-original-games-pc-backwards-compatibility
+    sourceNames:
+      - The Verge
+    sourceTypes:
+      - media
+    score: 56.73
+    mentions: 1
+  - title: M87 星系黑洞存在甜甜圈结构
+    url: https://www.solidot.org/story?sid=85868
+    sourceNames:
+      - Solidot 奇客
+    sourceTypes:
+      - media
+    score: 56.47
+    mentions: 1
+  - title: The Oura Ring 4 is almost as good as the newer model, but $150 cheaper
+    url: https://www.theverge.com/gadgets/1032311/oura-ring-4-smart-ring-deal-sale
+    sourceNames:
+      - The Verge
+    sourceTypes:
+      - media
+    score: 56.39
+    mentions: 1
+  - title: 腾讯计划将半数员工部署到 AI 原生业务
+    url: https://www.solidot.org/story?sid=85865
+    sourceNames:
+      - Solidot 奇客
+    sourceTypes:
+      - media
+    score: 56.2
+    mentions: 1
+  - title: 罗技给所有员工放假一天玩 GTA 6
+    url: https://www.solidot.org/story?sid=85864
+    sourceNames:
+      - Solidot 奇客
+    sourceTypes:
+      - media
+    score: 55.99
+    mentions: 1
+  - title: Jensen Huang’s exit puts Nvidia’s support for open source in question
+    url: https://techcrunch.com/2026/11/12/jensen-huangs-exit-puts-nvidias-support-for-open-source-in-question/
+    sourceNames:
+      - TechCrunch
+    sourceTypes:
+      - media
+    score: 55.94
+    mentions: 1
+  - title: Whoop just launched a social network
+    url: https://techcrunch.com/2026/11/12/whoop-just-launched-a-social-network/
+    sourceNames:
+      - TechCrunch
+    sourceTypes:
+      - media
+    score: 55.83
+    mentions: 1
+  - title: Apple’s HomeView Tries Face Authentication Without FaceID
+    url: https://www.wired.com/story/apples-homeview-tries-face-authentication-without-faceid/
+    sourceNames:
+      - Wired
+    sourceTypes:
+      - media
+    score: 55.67
+    mentions: 1
+  - title: Phota Labs uses AI to turn everyday photos into professional-looking shots
+    url: https://techcrunch.com/2026/11/12/phota-labs-uses-ai-to-turn-everyday-photos-into-professional-looking-shots/
+    sourceNames:
+      - TechCrunch
+    sourceTypes:
+      - media
+    score: 55.67
+    mentions: 1
+  - title: Jensen Huang agrees to testify before Congress
+    url: https://techcrunch.com/2026/11/12/jensen-huang-agrees-to-testify-before-congress/
+    sourceNames:
+      - TechCrunch
+    sourceTypes:
+      - media
+    score: 55.65
+    mentions: 1
+  - title: Synchron Pauses Trials of Its Brain Implant Due to Performance Issues
+    url: https://www.wired.com/story/synchron-pauses-trials-of-its-brain-implant-due-to-performance-issues/
+    sourceNames:
+      - Wired
+    sourceTypes:
+      - media
+    score: 55.65
+    mentions: 1
+  - title: Five ways Jensen Huang’s ouster from Nvidia could damage the AI industry
+    url: https://techcrunch.com/2026/11/12/five-ways-jensen-huangs-ouster-from-nvidia-could-damage-the-ai-industry/
+    sourceNames:
+      - TechCrunch
+    sourceTypes:
+      - media
+    score: 55.58
+    mentions: 1
+  - title: Nebius tests the neocloud playbook with $40 billion in planned spending
+    url: https://techcrunch.com/2026/11/12/nebius-tests-the-neocloud-playbook-with-40-billion-in-planned-spending/
+    sourceNames:
+      - TechCrunch
+    sourceTypes:
+      - media
+    score: 55.58
+    mentions: 1
+  - title: 'The unfolding Jensen Huang scandal: a timeline'
+    url: https://techcrunch.com/2026/11/12/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/
+    sourceNames:
+      - TechCrunch
+    sourceTypes:
+      - media
+    score: 55.55
+    mentions: 1
+  - title: '‘Bring Back THE Boss’: Nvidia Employees Petition for Jensen Huang’s Return'
+    url: https://www.wired.com/story/nvidia-employees-petition-for-jensen-huangs-return/
+    sourceNames:
+      - Wired
+    sourceTypes:
+      - media
+    score: 55.47
+    mentions: 1
+  - title: Climate Change Has Pushed the World's Ice Out of Its Safe Zone
+    url: https://www.wired.com/story/climate-change-abolishes-ice/
+    sourceNames:
+      - Wired
+    sourceTypes:
+      - media
+    score: 55.46
+    mentions: 1
+  - title: Alex Karp Said He’s a ‘Progressive.’ OK! Here’s Some Other Stuff He’s Said Recently
+    url: https://www.wired.com/story/alex-karp-said-hes-a-progressive-ok-heres-some-other-stuff-hes-said-recently/
+    sourceNames:
+      - Wired
+    sourceTypes:
+      - media
+    score: 55.42
+    mentions: 1
+  - title: Jensen Huang Is Out. Will Nvidia’s Rivals Cash In?
+    url: https://www.wired.com/story/uncanny-valley-podcast-jensen-huang-is-out-will-nvidias-rivals-cash-in/
+    sourceNames:
+      - Wired
+    sourceTypes:
+      - media
+    score: 55.42
+    mentions: 1
+  - title: Meet Colette Kress, Nvidia’s New Interim CEO
+    url: https://www.wired.com/story/who-is-colette-kress-the-woman-who-could-succeed-jensen-huang/
+    sourceNames:
+      - Wired
+    sourceTypes:
+      - media
+    score: 55.42
+    mentions: 1
+  - title: Jensen Huang Didn’t Name His Own Replacement as One of Tech’s Most Powerful Women
+    url: https://www.wired.com/story/jensen-huang-colette-kress-replacement-powerful-women-in-tech/
+    sourceNames:
+      - Wired
+    sourceTypes:
+      - media
+    score: 55.34
+    mentions: 1
+  - title: Jensen Huang Resigns as Nvidia CEO
+    url: https://www.wired.com/story/nvidia-ceo-jensen-huang-steps-down/
+    sourceNames:
+      - Wired
+    sourceTypes:
+      - media
+    score: 55.34
+    mentions: 1
+  - title: Democrats launch Nvidia investigation, write scathing letter on Huang’s ‘scheme’ with Trump
+    url: https://techcrunch.com/2026/11/12/democrats-launch-nvidia-investigation-write-scathing-letter-on-huangs-scheme-with-trump/
+    sourceNames:
+      - TechCrunch
+    sourceTypes:
+      - media
+    score: 55.31
+    mentions: 1
+  - title: Mint Mobile Will Give You $500 Off Select New Phones When You Sign Up for a Year
+    url: https://www.wired.com/story/mint-mobile-phone-deal-november-2026/
+    sourceNames:
+      - Wired
+    sourceTypes:
+      - media
+    score: 55.31
+    mentions: 1
+  - title: You Can Buy T-Shirts Glorifying Mass Shootings Almost Anywhere Online
+    url: https://www.wired.com/story/you-can-buy-t-shirts-glorifying-mass-shootings-almost-anywhere-online/
+    sourceNames:
+      - Wired
+    sourceTypes:
+      - media
+    score: 55.31
+    mentions: 1
+  - title: Google Wanted Spirit Airlines Data. Flight Attendants Found a Way to Opt Out
+    url: https://www.wired.com/story/google-wanted-spirit-airlines-data-flight-attendants-found-a-way-to-opt-out/
+    sourceNames:
+      - Wired
+    sourceTypes:
+      - media
+    score: 55.3
+    mentions: 1
+  - title: Nectar launches an AI agent to automate creator discovery and outreach for brands
+    url: https://techcrunch.com/2026/11/12/nectar-launches-an-ai-agent-to-automate-creator-discovery-and-outreach-for-brands/
+    sourceNames:
+      - TechCrunch
+    sourceTypes:
+      - media
+    score: 55.24
+    mentions: 1
+  - title: Major Microsoft Outlook Outage Leaves People With Email Jobs Unable to Email
+    url: https://www.wired.com/story/major-microsoft-outlook-outage-hits-365-customers-north-america/
+    sourceNames:
+      - Wired
+    sourceTypes:
+      - media
+    score: 55.23
+    mentions: 1
+  - title: Silicon Valley Is Still Defending Jensen Huang
+    url: https://www.wired.com/story/silicon-valley-is-still-defending-jensen-huang/
+    sourceNames:
+      - Wired
+    sourceTypes:
+      - media
+    score: 55.23
+    mentions: 1
+  - title: Hugging Face CEO vows to keep fighting for open source AI after Jensen Huang’s exit
+    url: https://techcrunch.com/2026/11/12/hugging-face-ceo-vows-to-keep-fighting-for-open-source-ai-after-jensen-huangs-exit/
+    sourceNames:
+      - TechCrunch
+    sourceTypes:
+      - media
+    score: 55.18
+    mentions: 1
+  - title: Jensen Huang’s $470 Billion Affair
+    url: https://www.wired.com/story/uncanny-valley-podcast-jensen-huangs-dollar470-billion-affair/
+    sourceNames:
+      - Wired
+    sourceTypes:
+      - media
+    score: 55.17
+    mentions: 1
+  - title: 'Exclusive: Fairphone Lands Its First US Carrier Partner in Boost Mobile'
+    url: https://www.wired.com/story/exclusive-fairphone-lands-its-first-us-carrier-partner-in-boost-mobile/
+    sourceNames:
+      - Wired
+    sourceTypes:
+      - media
+    score: 55.11
+    mentions: 1
+  - title: SoftBank’s billion-dollar loss may have put a cap on AI’s natural gas ambitions
+    url: https://techcrunch.com/2026/11/12/softbanks-billion-dollar-loss-may-have-put-a-cap-on-ais-natural-gas-ambitions/
+    sourceNames:
+      - TechCrunch
+    sourceTypes:
+      - media
+    score: 55.11
+    mentions: 1
+  - title: Jensen Huang is out at Nvidia — who is Colette Kress, his interim replacement?
+    url: https://techcrunch.com/2026/11/12/jensen-huang-is-out-at-nvidia-who-is-colette-kress-his-interim-replacement/
+    sourceNames:
+      - TechCrunch
+    sourceTypes:
+      - media
+    score: 55.04
+    mentions: 1
+  - title: 'Rocco Classic Smart Fridge Review: A Cool Conversation Piece'
+    url: https://www.wired.com/review/rocco-super-smart-fridge/
+    sourceNames:
+      - Wired
+    sourceTypes:
+      - media
+    score: 55.04
+    mentions: 1
+  - title: Google DeepMind Staff Tap the UK Government to Escalate Their Unionization Fight
+    url: https://www.wired.com/story/google-deepmind-staff-escalate-their-union-fight/
+    sourceNames:
+      - Wired
+    sourceTypes:
+      - media
+    score: 55.01
+    mentions: 1
+  - title: Here’s How Google Says It’s Making Its Smart Glasses More Private
+    url: https://www.wired.com/story/how-google-is-making-its-smart-glasses-more-private/
+    sourceNames:
+      - Wired
+    sourceTypes:
+      - media
+    score: 55
+    mentions: 1
+  - title: Trump floats Apple chairman Tim Cook as Jensen Huang’s successor
+    url: https://techcrunch.com/2026/11/12/trump-floats-apple-chairman-tim-cook-as-jensen-huangs-successor/
+    sourceNames:
+      - TechCrunch
+    sourceTypes:
+      - media
+    score: 54.99
+    mentions: 1
+  - title: Jensen Huang Basically Lit More Than $1 Trillion on Fire in Less Than a Month
+    url: https://www.wired.com/story/jensen-huang-tanked-a-trillion-dollars-in-less-than-a-month/
+    sourceNames:
+      - Wired
+    sourceTypes:
+      - media
+    score: 54.97
+    mentions: 1
+  - title: Google and Samsung’s Android XR Smart Glasses Are Finally Here
+    url: https://www.wired.com/story/google-samsung-intelligent-eyewear-launch-warby-parker-gentle-monster-smart-glasses/
+    sourceNames:
+      - Wired
+    sourceTypes:
+      - media
+    score: 54.91
+    mentions: 1
+  - title: Roborock Robot Vacuum Early Black Friday Deals (2026)
+    url: https://www.wired.com/story/best-early-black-friday-robot-vacuum-deals-roborock-2026/
+    sourceNames:
+      - Wired
+    sourceTypes:
+      - media
+    score: 54.91
+    mentions: 1
+  - title: Jensen Huang was having a third affair, Reuters reports
+    url: https://techcrunch.com/2026/11/12/jensen-huang-was-having-a-third-affair-reuters-reports/
+    sourceNames:
+      - TechCrunch
+    sourceTypes:
+      - media
+    score: 54.89
+    mentions: 1
+  - title: Walmart Early Black Friday Deals Double as Great Gifts (2026)
+    url: https://www.wired.com/story/walmart-black-friday-deals-gifts-2026/
+    sourceNames:
+      - Wired
+    sourceTypes:
+      - media
+    score: 54.86
+    mentions: 1
+  - title: United Airlines blocks AI agents from booking flights, citing cybersecurity risks
+    url: https://techcrunch.com/2026/11/12/united-airlines-blocks-ai-agents-from-booking-flights-citing-cybersecurity-risks/
+    sourceNames:
+      - TechCrunch
+    sourceTypes:
+      - media
+    score: 54.85
+    mentions: 1
+  - title: Google pushes privacy angle as Gemini-powered smartglasses debut starting at $395
+    url: https://arstechnica.com/google/2026/11/google-pushes-privacy-angle-as-gemini-powered-smartglasses-debut-starting-at-395/
+    sourceNames:
+      - Ars Technica
+    sourceTypes:
+      - media
+    score: 54.84
+    mentions: 1
+  - title: 'Best Open Earbuds (2026): Shokz, Bose, Soundcore, and More'
+    url: https://www.wired.com/story/best-open-earbuds/
+    sourceNames:
+      - Wired
+    sourceTypes:
+      - media
+    score: 54.83
+    mentions: 1
+  - title: Microsoft’s Outlook email hit by new outage
+    url: https://techcrunch.com/2026/11/12/microsofts-outlook-email-hit-by-new-outage/
+    sourceNames:
+      - TechCrunch
+    sourceTypes:
+      - media
+    score: 54.75
+    mentions: 1
+  - title: Google rolls out Gemini 4 Hydrogen, finally replacing 3.8 Flash
+    url: https://arstechnica.com/google/2026/11/google-rolls-out-gemini-4-hydrogen-finally-replacing-3-8-flash/
+    sourceNames:
+      - Ars Technica
+    sourceTypes:
+      - media
+    score: 54.74
+    mentions: 1
+  - title: FAA expands AI advice to manage air traffic congestion across entire US airspace
+    url: https://arstechnica.com/ai/2026/11/faa-expands-ai-advice-to-manage-air-traffic-congestion-across-entire-us-airspace/
+    sourceNames:
+      - Ars Technica
+    sourceTypes:
+      - media
+    score: 54.71
+    mentions: 1
+  - title: Ukraine says it can’t stop Russian strikes because Starshield is limited again
+    url: https://arstechnica.com/tech-policy/2026/11/ukraine-says-spacex-starshield-is-restricted-again-spacex-claims-it-isnt/
+    sourceNames:
+      - Ars Technica
+    sourceTypes:
+      - media
+    score: 54.68
+    mentions: 1
+  - title: The Elder Scrolls' most obscure adventure gets a 4K PC makeover
+    url: https://arstechnica.com/gaming/2026/11/the-elder-scrolls-most-obscure-adventure-gets-a-4k-pc-makeover/
+    sourceNames:
+      - Ars Technica
+    sourceTypes:
+      - media
+    score: 54.67
+    mentions: 1
+  - title: Google faces calls for AI moratoriums in schools after Gemini pilot backlash
+    url: https://arstechnica.com/tech-policy/2026/11/families-fight-to-keep-googles-disturbing-ai-off-school-issued-chromebooks/
+    sourceNames:
+      - Ars Technica
+    sourceTypes:
+      - media
+    score: 54.65
+    mentions: 1
+  - title: Muse can now place calls to US businesses — if you pay
+    url: https://techcrunch.com/2026/11/12/muse-can-now-place-calls-to-u-s-businesses-if-you-pay/
+    sourceNames:
+      - TechCrunch
+    sourceTypes:
+      - media
+    score: 54.65
+    mentions: 1
+  - title: 'Ars Live: What drone attacks on data centers mean for modern life in the cloud'
+    url: https://arstechnica.com/gadgets/2026/11/ars-live-can-the-cloud-survive-drone-strikes-on-data-centers/
+    sourceNames:
+      - Ars Technica
+    sourceTypes:
+      - media
+    score: 54.64
+    mentions: 1
+  - title: In reversal, American Cancer Society urges prostate cancer tests for all men
+    url: https://arstechnica.com/health/2026/11/in-reversal-american-cancer-society-urges-prostate-cancer-tests-for-all-men/
+    sourceNames:
+      - Ars Technica
+    sourceTypes:
+      - media
+    score: 54.63
+    mentions: 1
+  - title: The amazing disappearing exoplanet
+    url: https://arstechnica.com/science/2026/11/the-amazing-disappearing-exoplanet/
+    sourceNames:
+      - Ars Technica
+    sourceTypes:
+      - media
+    score: 54.6
+    mentions: 1
+  - title: Man's secret use of synthetic testosterone for cows nearly destroyed his heart
+    url: https://arstechnica.com/health/2026/11/mans-secret-use-of-synthetic-testosterone-for-cows-nearly-destroyed-his-heart/
+    sourceNames:
+      - Ars Technica
+    sourceTypes:
+      - media
+    score: 54.59
+    mentions: 1
+  - title: The 10 Best Early Black Friday TV Deals (2026)
+    url: https://www.wired.com/story/early-black-friday-tv-deals-11-12-26/
+    sourceNames:
+      - Wired
+    sourceTypes:
+      - media
+    score: 54.58
+    mentions: 1
+  - title: Nvidia CEO Jensen Huang has resigned
+    url: https://arstechnica.com/gadgets/2026/11/ceo-jensen-huangs-job-is-suddenly-on-the-line-at-nvidia/
+    sourceNames:
+      - Ars Technica
+    sourceTypes:
+      - media
+    score: 54.55
+    mentions: 1
+  - title: 'Review: Apple''s M6 iMac is pricey, but it''s still a good choice for a clean desk'
+    url: https://arstechnica.com/features/2026/11/review-apples-m6-imac-is-pricey-but-its-still-a-good-choice-for-a-clean-desk/
+    sourceNames:
+      - Ars Technica
+    sourceTypes:
+      - media
+    score: 54.54
+    mentions: 1
+  - title: Netflix releases new trailer for Ray Gunn
+    url: https://arstechnica.com/culture/2026/11/netflix-releases-new-trailer-for-ray-gunn/
+    sourceNames:
+      - Ars Technica
+    sourceTypes:
+      - media
+    score: 54.5
+    mentions: 1
+  - title: Cyberattack on Fireworks AI allowed hackers to access Notion customers’ chat transcripts
+    url: https://techcrunch.com/2026/11/12/cyberattack-on-fireworks-ai-allowed-hackers-to-access-notion-customers-chat-transcripts/
+    sourceNames:
+      - TechCrunch
+    sourceTypes:
+      - media
+    score: 54.47
+    mentions: 1
+  - title: Building a rocket is hard. AST SpaceMobile thinks it's "simple."
+    url: https://arstechnica.com/space/2026/11/building-a-rocket-is-hard-ast-spacemobile-thinks-its-simple/
+    sourceNames:
+      - Ars Technica
+    sourceTypes:
+      - media
+    score: 54.44
+    mentions: 1
+  - title: Hundreds of streaming services and nothing to watch
+    url: https://arstechnica.com/gadgets/2026/11/hundreds-of-streaming-services-and-nothing-to-watch/
+    sourceNames:
+      - Ars Technica
+    sourceTypes:
+      - media
+    score: 54.44
+    mentions: 1
+  - title: Norwest pushes deeper into AI with new $4B fund
+    url: https://techcrunch.com/2026/11/12/norwest-pushes-deeper-into-ai-with-new-4b-fund/
+    sourceNames:
+      - TechCrunch
+    sourceTypes:
+      - media
+    score: 54.42
+    mentions: 1
+  - title: Claude Fable 5.2 in GitHub Copilot
+    url: https://github.blog/changelog/2026-11-09-claude-fable-5-2-in-github-copilot
+    sourceNames:
+      - GitHub Changelog
+    sourceTypes:
+      - official
+    score: 54.28
+    mentions: 1
+  - title: GitHub App support for Enterprise Copilot seat management
+    url: https://github.blog/changelog/2026-11-10-github-app-support-for-enterprise-copilot-seat-management
+    sourceNames:
+      - GitHub Changelog
+    sourceTypes:
+      - official
+    score: 53.57
+    mentions: 1
+  - title: C++ language server now auto-configures MSBuild builds
+    url: https://github.blog/changelog/2026-11-10-c-language-server-now-auto-configures-msbuild-builds
+    sourceNames:
+      - GitHub Changelog
+    sourceTypes:
+      - official
+    score: 53.37
+    mentions: 1
+  - title: Dependabot alerts will pause on inactive repositories
+    url: https://github.blog/changelog/2026-11-10-dependabot-alerts-will-pause-on-inactive-repositories
+    sourceNames:
+      - GitHub Changelog
+    sourceTypes:
+      - official
+    score: 53.34
+    mentions: 1
+  - title: Git security vulnerabilities announced
+    url: https://github.blog/open-source/git/git-security-vulnerabilities-announced-7/
+    sourceNames:
+      - GitHub Blog
+    sourceTypes:
+      - official
+    score: 53.21
+    mentions: 1
+  - title: A more informative GitHub dashboard
+    url: https://github.blog/changelog/2026-11-10-a-more-informative-github-dashboard
+    sourceNames:
+      - GitHub Changelog
+    sourceTypes:
+      - official
+    score: 53.19
+    mentions: 1
+  - title: Didit MCP
+    url: https://www.producthunt.com/products/didit-3
+    sourceNames:
+      - Product Hunt
+    sourceTypes:
+      - product
+    score: 52.63
+    mentions: 1
+  - title: Crossfade
+    url: https://www.producthunt.com/products/crossfade
+    sourceNames:
+      - Product Hunt
+    sourceTypes:
+      - product
+    score: 52.58
+    mentions: 1
+  - title: Hoy for Mac
+    url: https://www.producthunt.com/products/hoy-for-mac
+    sourceNames:
+      - Product Hunt
+    sourceTypes:
+      - product
+    score: 52.5
+    mentions: 1
+  - title: We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.
+    url: https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/
+    sourceNames:
+      - Google AI Blog
+    sourceTypes:
+      - official
+    score: 52.23
+    mentions: 1
+  - title: Google Cloud launches Gemini for healthcare.
+    url: https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/
+    sourceNames:
+      - Google AI Blog
+    sourceTypes:
+      - official
+    score: 52.16
+    mentions: 1
+  - title: 'Gemini Intelligence: New features, on more devices'
+    url: https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/
+    sourceNames:
+      - Google AI Blog
+    sourceTypes:
+      - official
+    score: 52
+    mentions: 1
+  - title: Richard Posner has died
+    url: https://www.law.uchicago.edu/news/senior-lecturer-richard-posner-law-and-economics-pioneer-and-former-federal-appellate-judge
+    sourceNames:
+      - Hacker News
+    sourceTypes:
+      - community
+    score: 50.48
+    mentions: 1
+  - title: Bits or permutations? Spending a fixed inference budget on weight precision or on option-order averaging in small local language models
+    url: https://huggingface.co/papers/2611.14413
+    sourceNames:
+      - Hugging Face Papers
+    sourceTypes:
+      - papers
+    score: 50
+    mentions: 1
+  - title: 'CARTBench: Rubric-Based Evaluation of Shopping Advice for Complex and Ambiguous Requests with Timelines'
+    url: https://huggingface.co/papers/2611.05862
+    sourceNames:
+      - Hugging Face Papers
+    sourceTypes:
+      - papers
+    score: 50
+    mentions: 1
+  - title: 'CogBattery: Human-Referenced Evaluation of Cognitive Task Behavior and Structure in Language Models'
+    url: https://huggingface.co/papers/2607.24999
+    sourceNames:
+      - Hugging Face Papers
+    sourceTypes:
+      - papers
+    score: 50
+    mentions: 1
+  - title: Ensemble Routing for Prompt-Adaptive Cost-Aware LLM Inference
+    url: https://huggingface.co/papers/2611.10193
+    sourceNames:
+      - Hugging Face Papers
+    sourceTypes:
+      - papers
+    score: 50
+    mentions: 1
+  - title: 'Evolving Infra: Agent-Adaptive LLM Serving at Scale'
+    url: https://huggingface.co/papers/2611.12304
+    sourceNames:
+      - Hugging Face Papers
+    sourceTypes:
+      - papers
+    score: 50
+    mentions: 1
+  - title: 'FAME-QP: A GPU-Accelerated Quadratic-Programming Solver for Real-Time Model Predictive Control'
+    url: https://huggingface.co/papers/2611.13766
+    sourceNames:
+      - Hugging Face Papers
+    sourceTypes:
+      - papers
+    score: 50
+    mentions: 1
+  - title: 'GTAGym: Real AAA Game Tasks Environment for Evaluation and Reinforcement Learning'
+    url: https://huggingface.co/papers/2611.13028
+    sourceNames:
+      - Hugging Face Papers
+    sourceTypes:
+      - papers
+    score: 50
+    mentions: 1
+  - title: Incentivizing Self-Learning in Large Language Models via Reinforcement Learning
+    url: https://huggingface.co/papers/2610.39671
+    sourceNames:
+      - Hugging Face Papers
+    sourceTypes:
+      - papers
+    score: 50
+    mentions: 1
+  - title: 'Interactive Visual Gym: Evaluating Visual Interaction Models with Simulated Users in Interactive Worlds'
+    url: https://huggingface.co/papers/2611.08286
+    sourceNames:
+      - Hugging Face Papers
+    sourceTypes:
+      - papers
+    score: 50
+    mentions: 1
+  - title: 'Mixed Signals: Weight-Space Programming for EEG and ECG'
+    url: https://huggingface.co/papers/2611.13758
+    sourceNames:
+      - Hugging Face Papers
+    sourceTypes:
+      - papers
+    score: 50
+    mentions: 1
+  - title: Module-Aware Optimization for Graph Neural Networks
+    url: https://huggingface.co/papers/2611.08379
+    sourceNames:
+      - Hugging Face Papers
+    sourceTypes:
+      - papers
+    score: 50
+    mentions: 1
+  - title: 'PolyRoute: A Twelve-Language and Code-Mixed Benchmark for Typed-Decision Routing, with Baselines and a Leaderboard'
+    url: https://huggingface.co/papers/2611.13843
+    sourceNames:
+      - Hugging Face Papers
+    sourceTypes:
+      - papers
+    score: 50
+    mentions: 1
+  - title: 'Precision on Demand: Escalating Weight Bits at Uncertain Decoding Steps in a Small Local Model'
+    url: https://huggingface.co/papers/2611.14418
+    sourceNames:
+      - Hugging Face Papers
+    sourceTypes:
+      - papers
+    score: 50
+    mentions: 1
+  - title: Probing Transformer Representations Layer by Layer, Module by Module
+    url: https://huggingface.co/papers/2611.11531
+    sourceNames:
+      - Hugging Face Papers
+    sourceTypes:
+      - papers
+    score: 50
+    mentions: 1
+  - title: 'Read Less, Solve More: Token-Efficient Sparse Reading of External Content for AI Agents'
+    url: https://huggingface.co/papers/2608.22237
+    sourceNames:
+      - Hugging Face Papers
+    sourceTypes:
+      - papers
+    score: 50
+    mentions: 1
+  - title: Scaling Mathematical Proof Supervision from Structured Textbooks
+    url: https://huggingface.co/papers/2610.40394
+    sourceNames:
+      - Hugging Face Papers
+    sourceTypes:
+      - papers
+    score: 50
+    mentions: 1
+  - title: 'ScrapeBench: Evaluating Legal Compliance of AI Agents in Website Scraping'
+    url: https://huggingface.co/papers/2611.11306
+    sourceNames:
+      - Hugging Face Papers
+    sourceTypes:
+      - papers
+    score: 50
+    mentions: 1
+  - title: 'SteerDistill: Quantizing LLM Agents via Closed-Loop Teacher Steering'
+    url: https://huggingface.co/papers/2611.13410
+    sourceNames:
+      - Hugging Face Papers
+    sourceTypes:
+      - papers
+    score: 50
+    mentions: 1
+  - title: Subliminal Learning in Vision-Language Models
+    url: https://huggingface.co/papers/2611.08538
+    sourceNames:
+      - Hugging Face Papers
+    sourceTypes:
+      - papers
+    score: 50
+    mentions: 1
+  - title: Where Does Alignment Emerge and What Does It Mean? A Closer Look at the Platonic Representation Hypothesis
+    url: https://huggingface.co/papers/2611.12869
+    sourceNames:
+      - Hugging Face Papers
+    sourceTypes:
+      - papers
+    score: 50
+    mentions: 1
+  - title: 'WMIP: A Working-Memory-Inspired Programmable Probe of Cumulative State Tracking in Large Language Models'
+    url: https://huggingface.co/papers/2603.27343
+    sourceNames:
+      - Hugging Face Papers
+    sourceTypes:
+      - papers
+    score: 50
+    mentions: 1
+  - title: 'Beyond code generation: A developer’s guide to agentic engineering'
+    url: https://github.blog/ai-and-ml/github-copilot/beyond-code-generation-a-developers-guide-to-agentic-engineering/
+    sourceNames:
+      - GitHub Blog
+    sourceTypes:
+      - official
+    score: 48.57
+    mentions: 1
+  - title: CERN 如何为 LHC 研发下一代磁体
+    url: https://www.solidot.org/story?sid=85856
+    sourceNames:
+      - Solidot 奇客
+    sourceTypes:
+      - media
+    score: 48
+    mentions: 1
+  - title: Tool Built by Election Deniers Said These Voters Were Dead. We Found Them Alive
+    url: https://www.propublica.org/article/election-challenge-forsyth-county-georgia
+    sourceNames:
+      - Hacker News
+    sourceTypes:
+      - community
+    score: 47.8
+    mentions: 1
+  - title: Chicago schools to Google – we'd rather lose Search than be forced to accept AI
+    url: https://www.techspot.com/news/114532-chicago-schools-tell-google-they-can-live-without.html
+    sourceNames:
+      - Hacker News
+    sourceTypes:
+      - community
+    score: 47.72
+    mentions: 1
+  - title: Alice Huang, tied to Nvidia CEO, was barred from re-entering Singapore since Feb
+    url: https://www.asiaone.com/singapore/alice-huang-entry-ban-nvidia-megaspeed
+    sourceNames:
+      - Hacker News
+    sourceTypes:
+      - community
+    score: 47.36
+    mentions: 1
+  - title: Railway's Breach Shouldn't Have Been Possible
+    url: https://forteplatforms.com/blog/railway-breach-should-have-been-prevented
+    sourceNames:
+      - Hacker News
+    sourceTypes:
+      - community
+    score: 47.32
+    mentions: 1
+  - title: I asked Claude Fable 5.2 to turn my site into a 90s Silicon Graphics workstation
+    url: https://gregorywieber.com/indy/
+    sourceNames:
+      - Hacker News
+    sourceTypes:
+      - community
+    score: 47.16
+    mentions: 1
+  - title: US Intel isn't sure if Alice Huang spied on Nvidia for China
+    url: https://www.cnn.com/2026/11/12/politics/alice-huang-us-intel-jensen-huang-nvidia
+    sourceNames:
+      - Hacker News
+    sourceTypes:
+      - community
+    score: 47.12
+    mentions: 1
+  - title: 让老音箱焕发新生：Home Assistant Connect AUX-2 首发体验
+    url: https://sspai.com/post/118921
+    sourceNames:
+      - 少数派 sspai
+    sourceTypes:
+      - community
+    score: 46.9
+    mentions: 1
+  - title: What to know about this year’s UN climate talks
+    url: https://www.technologyreview.com/2026/11/11/1148308/un-climate-talks/
+    sourceNames:
+      - MIT Technology Review
+    sourceTypes:
+      - media
+    score: 46.85
+    mentions: 1
+  - title: What If America Loses the Al Race? [video]
+    url: https://www.youtube.com/watch?v=a7eW1OU1v00
+    sourceNames:
+      - Hacker News
+    sourceTypes:
+      - community
+    score: 46.84
+    mentions: 1
+  - title: Kids and Parents Are Protesting Google's Classroom AI
+    url: https://www.motherjones.com/politics/2026/11/google-ai-protests-students-parents-families-new-york-nationwide-search-lawsuit/
+    sourceNames:
+      - Hacker News
+    sourceTypes:
+      - community
+    score: 46.8
+    mentions: 1
+  - title: Big Walk used AI to fix a bug. Now the indie gaming world is having a reckoning
+    url: https://arstechnica.com/gaming/2026/11/big-walk-used-ai-to-fix-a-bug-now-the-indie-gaming-world-is-having-a-reckoning/
+    sourceNames:
+      - Hacker News
+    sourceTypes:
+      - community
+    score: 46.68
+    mentions: 1
+  - title: 英伟达股价 2 天暴跌 10%
+    url: https://www.solidot.org/story?sid=85854
+    sourceNames:
+      - Solidot 奇客
+    sourceTypes:
+      - media
+    score: 46.67
+    mentions: 1
+  - title: Architect of National Popular Vote Compact Regards NPV as a "Doomsday Machine"
+    url: https://www.vox.com/today-explained-newsletter/510466/national-popular-vote-compact-2026
+    sourceNames:
+      - Hacker News
+    sourceTypes:
+      - community
+    score: 46.64
+    mentions: 1
+  - title: 'The Download: preserving minds and weighing open AI risks'
+    url: https://www.technologyreview.com/2026/11/11/1148424/the-download-preserving-minds-open-ai-risks/
+    sourceNames:
+      - MIT Technology Review
+    sourceTypes:
+      - media
+    score: 46.58
+    mentions: 1
+  - title: Apple employee charged with murder following fatal accident near Apple Park
+    url: https://appleinsider.com/articles/26/11/11/apple-employee-charged-with-murder-following-fatal-accident-near-apple-park
+    sourceNames:
+      - Hacker News
+    sourceTypes:
+      - community
+    score: 46.48
+    mentions: 1
+  - title: Claude designed FPGA scaler board for 6th-gen consoles
+    url: https://github.com/bryfur/tang-av-scaler
+    sourceNames:
+      - Hacker News
+    sourceTypes:
+      - community
+    score: 46.48
+    mentions: 1
+  - title: Security flaws in popular AI tools have nearly tripled
+    url: https://birdyfoot.com/research/ai-tool-vulnerabilities
+    sourceNames:
+      - Hacker News
+    sourceTypes:
+      - community
+    score: 46.48
+    mentions: 1
+  - title: Widespread Microsoft outage takes down Outlook and other 365 services
+    url: https://www.msn.com/en-us/money/markets/microsoft-outage-hits-outlook-aws-and-google-users-also-report-issues/ar-AA2hjjWA
+    sourceNames:
+      - Hacker News
+    sourceTypes:
+      - community
+    score: 46.48
+    mentions: 1
+  - title: 'AI Bubble: ''Circular financing is over'' – Ed Zitron [video]'
+    url: https://www.youtube.com/watch?v=hhVpOvpXUEE
+    sourceNames:
+      - Hacker News
+    sourceTypes:
+      - community
+    score: 46.36
+    mentions: 1
+  - title: Machines of Loving Export Controls
+    url: https://mercuriusdream.com/loving-controls/
+    sourceNames:
+      - Hacker News
+    sourceTypes:
+      - community
+    score: 46.36
+    mentions: 1
+  - title: 'Show HN: As IrfanView isn''t on Linux, I''ve vibe-coded my own image viewer'
+    url: https://github.com/micha42-dot/uxzView
+    sourceNames:
+      - Hacker News
+    sourceTypes:
+      - community
+    score: 46.36
+    mentions: 1
+  - title: Dario Amodei says AI will cure cancer, Alzheimer's, heart disease in 10 years
+    url: https://garymarcus.substack.com/p/breaking-eli-lilly-ceo-becomes-latest
+    sourceNames:
+      - Hacker News
+    sourceTypes:
+      - community
+    score: 46.32
+    mentions: 1
+  - title: Google Antigravity Swarm (/Swarm)
+    url: https://antigravity.google/docs/swarm/
+    sourceNames:
+      - Hacker News
+    sourceTypes:
+      - community
+    score: 46.32
+    mentions: 1
+  - title: Habits of Highly Ineffective AI Programmers
+    url: https://medium.com/young-coder/7-habits-of-highly-ineffective-ai-programmers-f40febb3b6e7
+    sourceNames:
+      - Hacker News
+    sourceTypes:
+      - community
+    score: 46.32
+    mentions: 1
+  - title: Have AI timelines suddenly moved?
+    url: https://lars.yencken.org/have-ai-timelines-moved/
+    sourceNames:
+      - Hacker News
+    sourceTypes:
+      - community
+    score: 46.32
+    mentions: 1
+  - title: Life Cipher Challenge
+    url: https://github.com/t3spe/life-cipher/tree/main/challenge
+    sourceNames:
+      - Hacker News
+    sourceTypes:
+      - community
+    score: 46.32
+    mentions: 1
+  - title: 'Show HN: Agentview Chat – a chat UI for Claude Code background sessions'
+    url: https://github.com/clumsy-ug/agentview-chat
+    sourceNames:
+      - Hacker News
+    sourceTypes:
+      - community
+    score: 46.32
+    mentions: 1
+  - title: The Hunt for Claude October
+    url: https://github.com/DoubleV840/blip
+    sourceNames:
+      - Hacker News
+    sourceTypes:
+      - community
+    score: 46.32
+    mentions: 1
+  - title: Mac 选购指南 2026 冬季版
+    url: https://sspai.com/post/85735
+    sourceNames:
+      - 少数派 sspai
+    sourceTypes:
+      - community
+    score: 46.26
+    mentions: 1
+  - title: Firefox 内置 VPN 服务在三个月内不限制流量
+    url: https://www.solidot.org/story?sid=85861
+    sourceNames:
+      - Solidot 奇客
+    sourceTypes:
+      - media
+    score: 45.85
+    mentions: 1
+  - title: 刚果埃博拉病例突破 1.1 万例
+    url: https://www.solidot.org/story?sid=85858
+    sourceNames:
+      - Solidot 奇客
+    sourceTypes:
+      - media
+    score: 45.62
+    mentions: 1
+  - title: T-Mobile illegally imposed 50GB cap on low-income home Internet plan, NY says
+    url: https://arstechnica.com/tech-policy/2026/11/t-mobile-illegally-imposed-50-gb-cap-on-low-income-home-internet-plan-ny-says/
+    sourceNames:
+      - Ars Technica
+    sourceTypes:
+      - media
+    score: 44.69
+    mentions: 1
+  - title: NASA's secret weapon in the lunar space race may be ... procurement reform?
+    url: https://arstechnica.com/space/2026/11/nasa-takes-an-all-hands-on-deck-approach-in-its-return-to-the-moon/
+    sourceNames:
+      - Ars Technica
+    sourceTypes:
+      - media
+    score: 44.68
+    mentions: 1
+  - title: Anduril says its first satellite can see adversaries maneuver in orbital night
+    url: https://arstechnica.com/space/2026/11/anduril-demos-night-vision-sensor-for-tracking-satellites-in-darkness/
+    sourceNames:
+      - Ars Technica
+    sourceTypes:
+      - media
+    score: 44.67
+    mentions: 1
+  - title: Trump admin loses fight to spy on random journalists’ LinkedIn DMs
+    url: https://arstechnica.com/tech-policy/2026/11/trump-admin-loses-fight-to-spy-on-random-journalists-linkedin-dms/
+    sourceNames:
+      - Ars Technica
+    sourceTypes:
+      - media
+    score: 44.65
+    mentions: 1
+  - title: Taiwan’s chipmaking giant TSMC to invest $1B in Anthropic, OpenAI
+    url: https://arstechnica.com/ai/2026/11/taiwans-chipmaking-giant-tsmc-to-invest-1b-in-anthropic-openai/
+    sourceNames:
+      - Ars Technica
+    sourceTypes:
+      - media
+    score: 44.64
+    mentions: 1
+  - title: Accessibility statements now have a home on GitHub
+    url: https://github.blog/open-source/maintainers/accessibility-statements-now-have-a-home-on-github/
+    sourceNames:
+      - GitHub Blog
+    sourceTypes:
+      - official
+    score: 44.35
+    mentions: 1
+  - title: 'Game Off 2026: The theme is SHIFT'
+    url: https://github.blog/open-source/gaming/game-off-2026-the-theme-is-shift/
+    sourceNames:
+      - GitHub Blog
+    sourceTypes:
+      - official
+    score: 44.27
+    mentions: 1
+  - title: 'Octoverse: Commits, pushes, reach new highs in 2026 as developers build with agents'
+    url: https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/
+    sourceNames:
+      - GitHub Blog
+    sourceTypes:
+      - official
+    score: 44.1
+    mentions: 1
+  - title: Inside GitHub’s new Git storage architecture
+    url: https://github.blog/engineering/architecture-optimization/inside-githubs-new-git-storage-architecture/
+    sourceNames:
+      - GitHub Blog
+    sourceTypes:
+      - official
+    score: 43.83
+    mentions: 1
+  - title: 'GitHub Universe 2026: Evolving every layer of the stack'
+    url: https://github.blog/news-insights/company-news/github-universe-2026-evolving-every-layer-of-the-stack/
+    sourceNames:
+      - GitHub Blog
+    sourceTypes:
+      - official
+    score: 43.81
+    mentions: 1
+  - title: Arnis turns any place on Earth into a Minecraft world
+    url: https://github.blog/open-source/maintainers/arnis-turns-any-place-on-earth-into-a-minecraft-world/
+    sourceNames:
+      - GitHub Blog
+    sourceTypes:
+      - official
+    score: 43.69
+    mentions: 1
+  - title: Making global data easier to explore
+    url: https://blog.google/innovation-and-ai/technology/ai/google-un-data-commons-platform/
+    sourceNames:
+      - Google AI Blog
+    sourceTypes:
+      - official
+    score: 43.18
+    mentions: 1
+  - title: AI for Societal Impact
+    url: https://blog.google/innovation-and-ai/technology/ai/ai-for-societal-impact/
+    sourceNames:
+      - Google AI Blog
+    sourceTypes:
+      - official
+    score: 43.16
+    mentions: 1
+  - title: Southeast Asia’s digital economy to hit $368 billion
+    url: https://blog.google/company-news/inside-google/around-the-globe/google-asia/e-conomy-sea-report-2026/
+    sourceNames:
+      - Google AI Blog
+    sourceTypes:
+      - official
+    score: 43.08
+    mentions: 1
+  - title: Co-creating the future of fashion with Google
+    url: https://blog.google/innovation-and-ai/technology/ai/google-flow-fashion-week/
+    sourceNames:
+      - Google AI Blog
+    sourceTypes:
+      - official
+    score: 43.02
+    mentions: 1
+  - title: 'Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips'
+    url: https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/
+    sourceNames:
+      - Google AI Blog
+    sourceTypes:
+      - official
+    score: 43
+    mentions: 1
+  - title: 'Gemini 4 Argon: Built to solve your hardest problems'
+    url: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/
+    sourceNames:
+      - Google AI Blog
+    sourceTypes:
+      - official
+    score: 42.97
+    mentions: 1
+  - title: New experts join Google’s AI & Economy team
+    url: https://blog.google/innovation-and-ai/technology/ai/expanding-ai-economy-research-bench/
+    sourceNames:
+      - Google AI Blog
+    sourceTypes:
+      - official
+    score: 42.95
+    mentions: 1
+  - title: Google Beam expands with new regions, partners, and customers
+    url: https://blog.google/innovation-and-ai/technology/research/google-beam-expansion/
+    sourceNames:
+      - Google AI Blog
+    sourceTypes:
+      - official
+    score: 42.89
+    mentions: 1
+  - title: 'Introducing Playground: Create and play custom games'
+    url: https://blog.google/innovation-and-ai/technology/ai/playground-experimental-gaming-platform/
+    sourceNames:
+      - Google AI Blog
+    sourceTypes:
+      - official
+    score: 42.83
+    mentions: 1
+  - title: 'Our newest AI Quest: Mapping the human brain'
+    url: https://blog.google/products-and-platforms/products/education/ai-quests-polar-peaks/
+    sourceNames:
+      - Google AI Blog
+    sourceTypes:
+      - official
+    score: 42.72
+    mentions: 1
+  - title: Infinite Drive
+    url: https://www.producthunt.com/products/infinite-drive
+    sourceNames:
+      - Product Hunt
+    sourceTypes:
+      - product
+    score: 42.64
+    mentions: 1
+  - title: Skysoon
+    url: https://www.producthunt.com/products/skysoon
+    sourceNames:
+      - Product Hunt
+    sourceTypes:
+      - product
+    score: 42.63
+    mentions: 1
+  - title: Sluice
+    url: https://www.producthunt.com/products/sluice-2
+    sourceNames:
+      - Product Hunt
+    sourceTypes:
+      - product
+    score: 42.6
+    mentions: 1
+  - title: Marqly 7.0
+    url: https://www.producthunt.com/products/marqly
+    sourceNames:
+      - Product Hunt
+    sourceTypes:
+      - product
+    score: 42.58
+    mentions: 1
+  - title: Jot 2.0
+    url: https://www.producthunt.com/products/jot-2-0
+    sourceNames:
+      - Product Hunt
+    sourceTypes:
+      - product
+    score: 42.57
+    mentions: 1
+  - title: Watch the winning trailer from the Future Vision XPRIZE, The Gifted.
+    url: https://blog.google/innovation-and-ai/technology/ai/winner-future-vision-xprize/
+    sourceNames:
+      - Google AI Blog
+    sourceTypes:
+      - official
+    score: 42.57
+    mentions: 1
+  - title: Harness Memory
+    url: https://www.producthunt.com/products/epsilla
+    sourceNames:
+      - Product Hunt
+    sourceTypes:
+      - product
+    score: 42.56
+    mentions: 1
+  - title: Insight7 Voice AI Agents
+    url: https://www.producthunt.com/products/insight7
+    sourceNames:
+      - Product Hunt
+    sourceTypes:
+      - product
+    score: 42.55
+    mentions: 1
+  - title: LeaseWire
+    url: https://www.producthunt.com/products/leasewire
+    sourceNames:
+      - Product Hunt
+    sourceTypes:
+      - product
+    score: 42.48
+    mentions: 1
+  - title: Nameshot
+    url: https://www.producthunt.com/products/nameshot-2
+    sourceNames:
+      - Product Hunt
+    sourceTypes:
+      - product
+    score: 42.45
+    mentions: 1
+  - title: The latest AI news we announced in October 2026
+    url: https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026/
+    sourceNames:
+      - Google AI Blog
+    sourceTypes:
+      - official
+    score: 42.44
+    mentions: 1
+  - title: 'The Download: empty AI climate claims, and an Nvidia investigation'
+    url: https://www.technologyreview.com/2026/11/09/1148176/the-download-empty-ai-climate-claims-and-an-nvidia-investigation/
+    sourceNames:
+      - MIT Technology Review
+    sourceTypes:
+      - media
+    score: 40.63
+    mentions: 1
+  - title: Evolving metal extraction processes
+    url: https://www.technologyreview.com/2026/11/10/1147726/evolving-metal-extraction-processes/
+    sourceNames:
+      - MIT Technology Review
+    sourceTypes:
+      - media
+    score: 40.25
+    mentions: 1
+  - title: 'The Download: Pelosi’s successor targets AI and data centers face power woes'
+    url: https://www.technologyreview.com/2026/11/10/1148150/the-download-pelosi-successor-ai-regulation-data-center-backlash/
+    sourceNames:
+      - MIT Technology Review
+    sourceTypes:
+      - media
+    score: 39.77
+    mentions: 1
+  - title: 派早报：Apple 公布 Swift Student Challenge 安排、微软发布 Auto SR 等
+    url: https://sspai.com/post/118935
+    sourceNames:
+      - 少数派 sspai
+    sourceTypes:
+      - community
+    score: 36.37
+    mentions: 1
+  - title: 从优胜美地到金门大桥：跟着 macOS 游览加州
+    url: https://sspai.com/post/118175
+    sourceNames:
+      - 少数派 sspai
+    sourceTypes:
+      - community
+    score: 36.29
+    mentions: 1
+  - title: RetroSweeper Go：复古外观、更有手感的扫雷游戏
+    url: https://sspai.com/post/118458
+    sourceNames:
+      - 少数派 sspai
+    sourceTypes:
+      - community
+    score: 36.29
+    mentions: 1
+  - title: Klang
+    url: https://www.producthunt.com/products/klang
+    sourceNames:
+      - Product Hunt
+    sourceTypes:
+      - product
+    score: 35.64
+    mentions: 1
+  - title: three.dev
+    url: https://www.producthunt.com/products/three-dev
+    sourceNames:
+      - Product Hunt
+    sourceTypes:
+      - product
+    score: 35.61
+    mentions: 1
+  - title: Yogurt
+    url: https://www.producthunt.com/products/yogurt
+    sourceNames:
+      - Product Hunt
+    sourceTypes:
+      - product
+    score: 35.56
+    mentions: 1
+  - title: Adobe AI Assistant
+    url: https://www.producthunt.com/products/adobe-ai-assistant
+    sourceNames:
+      - Product Hunt
+    sourceTypes:
+      - product
+    score: 35.55
+    mentions: 1
+  - title: Innovating with AI in the special chemicals industry
+    url: https://www.technologyreview.com/2026/11/09/1147654/innovating-with-ai-in-the-special-chemicals-industry/
+    sourceNames:
+      - MIT Technology Review
+    sourceTypes:
+      - media
+    score: 35.51
+    mentions: 1
+  - title: Mang.sh
+    url: https://www.producthunt.com/products/mang-sh
+    sourceNames:
+      - Product Hunt
+    sourceTypes:
+      - product
+    score: 35.46
+    mentions: 1
+  - title: Nancy Pelosi’s replacement is ready to regulate AI
+    url: https://www.technologyreview.com/2026/11/09/1148182/nancy-pelosis-replacement-is-ready-to-regulate-ai/
+    sourceNames:
+      - MIT Technology Review
+    sourceTypes:
+      - media
+    score: 34.66
+    mentions: 1
+  - title: The backlash about data centers might really just be about electricity
+    url: https://www.technologyreview.com/2026/11/09/1148194/the-backlash-about-data-centers-might-really-just-be-about-electricity/
+    sourceNames:
+      - MIT Technology Review
+    sourceTypes:
+      - media
+    score: 34.62
+    mentions: 1
+  - title: Spacefast by Automattic
+    url: https://www.producthunt.com/products/spacefast-by-automattic
+    sourceNames:
+      - Product Hunt
+    sourceTypes:
+      - product
+    score: 30.57
+    mentions: 1
+  - title: Cloudways Velocity
+    url: https://www.producthunt.com/products/cloudways
+    sourceNames:
+      - Product Hunt
+    sourceTypes:
+      - product
+    score: 30.55
+    mentions: 1
+  - title: YouArt Desktop App
+    url: https://www.producthunt.com/products/youart
+    sourceNames:
+      - Product Hunt
+    sourceTypes:
+      - product
+    score: 30.34
+    mentions: 1
+  - title: 社区速递 165 | 透明工牌与派友十月购物清单
+    url: https://sspai.com/post/118861
+    sourceNames:
+      - 少数派 sspai
+    sourceTypes:
+      - community
+    score: 29.9
+    mentions: 1
+  - title: Plurai Simulation
+    url: https://www.producthunt.com/products/plurai
+    sourceNames:
+      - Product Hunt
+    sourceTypes:
+      - product
+    score: 26.65
+    mentions: 1
+  - title: Neura HQ
+    url: https://www.producthunt.com/products/neura-4
+    sourceNames:
+      - Product Hunt
+    sourceTypes:
+      - product
+    score: 26.63
+    mentions: 1
+  - title: Customer.io Fall Release
+    url: https://www.producthunt.com/products/customer-io
+    sourceNames:
+      - Product Hunt
+    sourceTypes:
+      - product
+    score: 26.61
+    mentions: 1
+  - title: 'Sendr V4: Lovable for GTM'
+    url: https://www.producthunt.com/products/sendr
+    sourceNames:
+      - Product Hunt
+    sourceTypes:
+      - product
+    score: 26.61
+    mentions: 1
+  - title: CanyonOS
+    url: https://www.producthunt.com/products/canyon-code
+    sourceNames:
+      - Product Hunt
+    sourceTypes:
+      - product
+    score: 26.53
+    mentions: 1
