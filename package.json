@@ -14,6 +14,8 @@
     "format": "prettier --check .",
     "check": "prettier --write . && eslint --fix",
     "digest:generate": "bun scripts/digest/run.ts",
+    "test:r2": "vitest run --config vitest.digest.config.ts tests/digest/r2.test.ts",
+    "digest:test:r2": "vitest run --config vitest.digest.config.ts tests/digest/r2.test.ts",
     "digest:test:picker": "vitest run --config vitest.digest.config.ts tests/digest/picker.test.ts",
     "digest:test:sources": "vitest run --config vitest.digest.config.ts tests/digest/sources.fixture.test.ts",
     "digest:test:sources:live": "RUN_LIVE_SOURCE_TESTS=1 vitest run --config vitest.digest.config.ts tests/digest/sources.live.test.ts",

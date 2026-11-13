@@ -127,7 +127,7 @@ export function CalendarPicker({
         : 'right-0'
 
   return (
-    <div className="relative inline-block" ref={containerRef}>
+    <div className="relative z-30 inline-block" ref={containerRef}>
       <button
         type="button"
         onClick={() => setIsOpen(!isOpen)}
@@ -145,7 +145,7 @@ export function CalendarPicker({
 
       {isOpen ? (
         <div
-          className={`absolute top-full z-999 mt-2 w-72 rounded-2xl border border-emerald-100 bg-white p-4 shadow-xl ring-1 ring-black/5 ${alignClass} animate-in fade-in zoom-in-95 duration-150`}
+          className={`absolute top-full z-999 mt-2 w-72 rounded-2xl border border-emerald-100 bg-white p-4 shadow-2xl ring-1 ring-black/10 ${alignClass} animate-in fade-in zoom-in-95 duration-150`}
         >
           {/* Header */}
           <div className="flex items-center justify-between pb-3 border-b border-slate-100">

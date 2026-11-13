@@ -23,6 +23,11 @@ export function RevealOnScroll(props: RevealOnScrollProps) {
     const element = ref.current
     if (!element) return
 
+    if (typeof IntersectionObserver === 'undefined') {
+      setIsVisible(true)
+      return
+    }
+
     const observer = new IntersectionObserver(
       (entries) => {
         for (const entry of entries) {
@@ -35,8 +40,8 @@ export function RevealOnScroll(props: RevealOnScrollProps) {
         }
       },
       {
-        threshold: 0.12,
-        rootMargin: '0px 0px -3% 0px',
+        threshold: 0.01,
+        rootMargin: '120px 0px 80px 0px',
       },
     )
 

@@ -1,6 +1,7 @@
 import { mkdir, readdir, unlink, writeFile } from 'node:fs/promises'
 import path from 'node:path'
 import yaml from 'js-yaml'
+import { generateAndSaveDailyBanner } from './lib/dailyBanner'
 import { clusterCandidates, dedupeCandidates, normalizeUrl } from './lib/dedupe'
 import type { PickedStory, RelatedStoryContext, WrittenStory } from './lib/llm'
 import { assertLlmConfigured, writeMdx } from './lib/llm'
@@ -438,6 +439,8 @@ async function main(): Promise<void> {
 
   await mkdir(targetDir, { recursive: true })
   const usedNames = new Set<string>()
+  const storyTitles: string[] = []
+  const storyCategories: string[] = []
   let leadCoverImage = ''
 
   for (const [index, story] of selectedStories.entries()) {
@@ -451,6 +454,11 @@ async function main(): Promise<void> {
         `[digest] writeMdx fallback for "${story.headline}": ${error instanceof Error ? error.message : String(error)}`,
       )
       article = buildFallbackArticle(story, contexts)
+    }
+
+    storyTitles.push(article.title)
+    if (article.category || story.category) {
+      storyCategories.push(article.category || story.category)
     }
 
     const sourceUrls = uniqueUrls([
@@ -512,10 +520,24 @@ async function main(): Promise<void> {
     console.log(`[digest] wrote ${path.relative(process.cwd(), outputPath)}`)
   }
 
+  // Generate unique programmatic editorial daily banner
+  let dailyCoverUrl = ''
+  try {
+    dailyCoverUrl = await generateAndSaveDailyBanner({
+      date,
+      storyTitles,
+      categories: Array.from(new Set(storyCategories)),
+    })
+  } catch (bannerError) {
+    console.warn(
+      `[digest] daily banner generation fallback: ${bannerError instanceof Error ? bannerError.message : String(bannerError)}`,
+    )
+  }
+
   const dataYamlContent = buildDayDataYaml({
     date,
     candidates: scored,
-    coverImage: leadCoverImage,
+    coverImage: dailyCoverUrl || leadCoverImage,
     coverAlt: `${date} 快知速览封面`,
   })
   const dataYamlPath = path.join(targetDir, 'data.yaml')

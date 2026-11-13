@@ -1,7 +1,7 @@
 date: '2026-11-13'
-coverImage: https://media.wired.com/photos/6af6533dc5d481da1362b330/191:100/w_1280,c_limit/Petition-Bring-Back-Jensen-Business-2299493060.jpg
+coverImage: https://cos.xu756.top/images/digest/2026-11-13/daily-cover.webp
 coverAlt: 2026-11-13 快知速览封面
-candidateCount: 212
+candidateCount: 208
 featured:
   - &ref_0
     title: Secret scanning detects Cloudflare service tokens
@@ -40,15 +40,6 @@ featured:
     score: 70.15
     mentions: 1
   - &ref_4
-    title: Nvidia employees petition to bring back Jensen Huang
-    url: https://www.wired.com/story/nvidia-employees-petition-for-jensen-huangs-return/
-    sourceNames:
-      - Hacker News
-    sourceTypes:
-      - community
-    score: 70
-    mentions: 1
-  - &ref_5
     title: 'GitHub availability report: October 2026'
     url: https://github.blog/news-insights/company-news/github-availability-report-october-2026/
     sourceNames:
@@ -57,32 +48,41 @@ featured:
       - official
     score: 69.58
     mentions: 1
-  - &ref_6
-    title: Google Search gets a major upgrade with Gemini 4 Hydrogen
-    url: https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/
+  - &ref_5
+    title: How Amplitude ships product improvements in 1–2 days with OpenAI
+    url: https://openai.com/business/customer-stories/amplitude
     sourceNames:
-      - Google AI Blog
+      - OpenAI Blog
     sourceTypes:
       - official
-    score: 69.05
+    score: 69.43
+    mentions: 1
+  - &ref_6
+    title: Gondola doubles revenue as its team builds more with Codex
+    url: https://openai.com/business/customer-stories/gondola
+    sourceNames:
+      - OpenAI Blog
+    sourceTypes:
+      - official
+    score: 69.15
     mentions: 1
   - &ref_7
-    title: Microsoft Outlook is still down
-    url: https://www.theverge.com/tech/1032226/microsoft-outlook-is-down
+    title: Holiday Extras is rethinking what it can build with Codex
+    url: https://openai.com/business/customer-stories/holidays-extras-codex
     sourceNames:
-      - The Verge
+      - OpenAI Blog
     sourceTypes:
-      - media
-    score: 69.01
+      - official
+    score: 69.12
     mentions: 1
   - &ref_8
-    title: Microsoft’s Outlook email hit by new outage
-    url: https://techcrunch.com/2026/11/12/microsofts-outlook-email-hit-by-new-outage/
+    title: Jensen Huang Resigns as Nvidia CEO
+    url: https://www.wired.com/story/nvidia-ceo-jensen-huang-steps-down/
     sourceNames:
-      - TechCrunch
+      - Wired
     sourceTypes:
       - media
-    score: 66.75
+    score: 67.34
     mentions: 1
 all:
   - *ref_0
@@ -94,6 +94,22 @@ all:
   - *ref_6
   - *ref_7
   - *ref_8
+  - title: Jensen Huang’s $470 Billion Affair
+    url: https://www.wired.com/story/uncanny-valley-podcast-jensen-huangs-dollar470-billion-affair/
+    sourceNames:
+      - Wired
+    sourceTypes:
+      - media
+    score: 67.17
+    mentions: 1
+  - title: Microsoft Outlook is still down
+    url: https://www.theverge.com/tech/1032226/microsoft-outlook-is-down
+    sourceNames:
+      - The Verge
+    sourceTypes:
+      - media
+    score: 63.01
+    mentions: 1
   - title: Google’s new Gemini model is better at understanding complicated questions
     url: https://www.theverge.com/ai-artificial-intelligence/1032505/google-search-ai-mode-gemini-4-hydrogen
     sourceNames:
@@ -126,13 +142,21 @@ all:
       - official
     score: 60.63
     mentions: 1
-  - title: 'Try Tabletop: Customizable, collaborative spaces for groups to plan, play and do more together.'
-    url: https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/
+  - title: ChatGPT Plus for veterans and servicemembers
+    url: https://openai.com/index/chatgpt-plus-for-veterans
     sourceNames:
-      - Google AI Blog
+      - OpenAI Blog
     sourceTypes:
       - official
-    score: 59.26
+    score: 59.28
+    mentions: 1
+  - title: Supporting research on AI and children’s safety
+    url: https://openai.com/index/children-first-declaration
+    sourceNames:
+      - OpenAI Blog
+    sourceTypes:
+      - official
+    score: 59.25
     mentions: 1
   - title: Gemini 4 Carbon in GitHub Copilot
     url: https://github.blog/changelog/2026-11-10-gemini-4-carbon-in-github-copilot
@@ -142,29 +166,29 @@ all:
       - official
     score: 59.23
     mentions: 1
-  - title: 'Gemini Decisions API: Fast, calibrated multimodal decisions'
-    url: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/
+  - title: Gilbert + Tobin rethinks the business of law with AI
+    url: https://openai.com/index/gilbert-tobin-sam-nickless
     sourceNames:
-      - Google AI Blog
+      - OpenAI Blog
     sourceTypes:
       - official
-    score: 59.06
+    score: 58.74
     mentions: 1
-  - title: Experience the art and legacy of Dr. Esther Mahlangu
-    url: https://blog.google/company-news/outreach-and-initiatives/arts-culture/esther-mahlangu/
+  - title: Singapore Airlines elevates travel & work with OpenAI technology
+    url: https://openai.com/index/singapore-airlines-travel-work
     sourceNames:
-      - Google AI Blog
+      - OpenAI Blog
     sourceTypes:
       - official
-    score: 58.73
+    score: 58.4
     mentions: 1
-  - title: Microsoft's Outlook.com Is Down
-    url: https://outlook.com/
+  - title: Jensen Huang's Last Hours as Nvidia CEO
+    url: https://www.bloomberg.com/news/articles/2026-11-13/inside-jensen-huang-s-final-hours-as-the-ceo-of-nvidia
     sourceNames:
       - Hacker News
     sourceTypes:
       - community
-    score: 58.56
+    score: 58.36
     mentions: 1
   - title: 《Big Walk》开发商利用 AI 修 Bug 引起争议
     url: https://www.solidot.org/story?sid=85869
@@ -205,6 +229,14 @@ all:
     sourceTypes:
       - media
     score: 56.99
+    mentions: 1
+  - title: Switcher (2004)
+    url: https://folklore.org/Switcher.html
+    sourceNames:
+      - Hacker News
+    sourceTypes:
+      - community
+    score: 56.96
     mentions: 1
   - title: 《Python 之禅》作者 Tim Peters 去世
     url: https://www.solidot.org/story?sid=85867
@@ -326,14 +358,6 @@ all:
       - media
     score: 55.67
     mentions: 1
-  - title: Jensen Huang agrees to testify before Congress
-    url: https://techcrunch.com/2026/11/12/jensen-huang-agrees-to-testify-before-congress/
-    sourceNames:
-      - TechCrunch
-    sourceTypes:
-      - media
-    score: 55.65
-    mentions: 1
   - title: Synchron Pauses Trials of Its Brain Implant Due to Performance Issues
     url: https://www.wired.com/story/synchron-pauses-trials-of-its-brain-implant-due-to-performance-issues/
     sourceNames:
@@ -365,6 +389,14 @@ all:
     sourceTypes:
       - media
     score: 55.55
+    mentions: 1
+  - title: '‘Bring Back THE Boss’: Nvidia Employees Petition for Jensen Huang’s Return'
+    url: https://www.wired.com/story/nvidia-employees-petition-for-jensen-huangs-return/
+    sourceNames:
+      - Wired
+    sourceTypes:
+      - media
+    score: 55.47
     mentions: 1
   - title: Climate Change Has Pushed the World's Ice Out of Its Safe Zone
     url: https://www.wired.com/story/climate-change-abolishes-ice/
@@ -400,14 +432,6 @@ all:
     mentions: 1
   - title: Jensen Huang Didn’t Name His Own Replacement as One of Tech’s Most Powerful Women
     url: https://www.wired.com/story/jensen-huang-colette-kress-replacement-powerful-women-in-tech/
-    sourceNames:
-      - Wired
-    sourceTypes:
-      - media
-    score: 55.34
-    mentions: 1
-  - title: Jensen Huang Resigns as Nvidia CEO
-    url: https://www.wired.com/story/nvidia-ceo-jensen-huang-steps-down/
     sourceNames:
       - Wired
     sourceTypes:
@@ -477,14 +501,6 @@ all:
     sourceTypes:
       - media
     score: 55.18
-    mentions: 1
-  - title: Jensen Huang’s $470 Billion Affair
-    url: https://www.wired.com/story/uncanny-valley-podcast-jensen-huangs-dollar470-billion-affair/
-    sourceNames:
-      - Wired
-    sourceTypes:
-      - media
-    score: 55.17
     mentions: 1
   - title: 'Exclusive: Fairphone Lands Its First US Carrier Partner in Boost Mobile'
     url: https://www.wired.com/story/exclusive-fairphone-lands-its-first-us-carrier-partner-in-boost-mobile/
@@ -605,6 +621,14 @@ all:
     sourceTypes:
       - media
     score: 54.83
+    mentions: 1
+  - title: Microsoft’s Outlook email hit by new outage
+    url: https://techcrunch.com/2026/11/12/microsofts-outlook-email-hit-by-new-outage/
+    sourceNames:
+      - TechCrunch
+    sourceTypes:
+      - media
+    score: 54.75
     mentions: 1
   - title: Google rolls out Gemini 4 Hydrogen, finally replacing 3.8 Flash
     url: https://arstechnica.com/google/2026/11/google-rolls-out-gemini-4-hydrogen-finally-replacing-3-8-flash/
@@ -750,14 +774,6 @@ all:
       - media
     score: 54.42
     mentions: 1
-  - title: Africa's solar revolution is vast and speedy
-    url: https://www.economist.com/middle-east-and-africa/2026/11/12/africas-solar-revolution-is-vast-and-speedy
-    sourceNames:
-      - Hacker News
-    sourceTypes:
-      - community
-    score: 54.36
-    mentions: 1
   - title: Claude Fable 5.2 in GitHub Copilot
     url: https://github.blog/changelog/2026-11-09-claude-fable-5-2-in-github-copilot
     sourceNames:
@@ -806,6 +822,14 @@ all:
       - official
     score: 53.19
     mentions: 1
+  - title: Didit MCP
+    url: https://www.producthunt.com/products/didit-3
+    sourceNames:
+      - Product Hunt
+    sourceTypes:
+      - product
+    score: 52.63
+    mentions: 1
   - title: Hoy for Mac
     url: https://www.producthunt.com/products/hoy-for-mac
     sourceNames:
@@ -814,213 +838,165 @@ all:
       - product
     score: 52.5
     mentions: 1
-  - title: We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.
-    url: https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/
-    sourceNames:
-      - Google AI Blog
-    sourceTypes:
-      - official
-    score: 52.23
-    mentions: 1
-  - title: Google Cloud launches Gemini for healthcare.
-    url: https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/
-    sourceNames:
-      - Google AI Blog
-    sourceTypes:
-      - official
-    score: 52.16
-    mentions: 1
-  - title: 'Gemini Intelligence: New features, on more devices'
-    url: https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/
-    sourceNames:
-      - Google AI Blog
-    sourceTypes:
-      - official
-    score: 52
-    mentions: 1
-  - title: Bits or permutations? Spending a fixed inference budget on weight precision or on option-order averaging in small local language models
-    url: https://huggingface.co/papers/2611.14413
-    sourceNames:
-      - Hugging Face Papers
-    sourceTypes:
-      - papers
-    score: 50
-    mentions: 1
-  - title: 'CARTBench: Rubric-Based Evaluation of Shopping Advice for Complex and Ambiguous Requests with Timelines'
-    url: https://huggingface.co/papers/2611.05862
-    sourceNames:
-      - Hugging Face Papers
-    sourceTypes:
-      - papers
-    score: 50
-    mentions: 1
-  - title: 'CogBattery: Human-Referenced Evaluation of Cognitive Task Behavior and Structure in Language Models'
-    url: https://huggingface.co/papers/2607.24999
-    sourceNames:
-      - Hugging Face Papers
-    sourceTypes:
-      - papers
-    score: 50
-    mentions: 1
-  - title: Ensemble Routing for Prompt-Adaptive Cost-Aware LLM Inference
-    url: https://huggingface.co/papers/2611.10193
-    sourceNames:
-      - Hugging Face Papers
-    sourceTypes:
-      - papers
-    score: 50
-    mentions: 1
-  - title: 'Evolving Infra: Agent-Adaptive LLM Serving at Scale'
-    url: https://huggingface.co/papers/2611.12304
-    sourceNames:
-      - Hugging Face Papers
-    sourceTypes:
-      - papers
-    score: 50
-    mentions: 1
-  - title: 'FAME-QP: A GPU-Accelerated Quadratic-Programming Solver for Real-Time Model Predictive Control'
-    url: https://huggingface.co/papers/2611.13766
-    sourceNames:
-      - Hugging Face Papers
-    sourceTypes:
-      - papers
-    score: 50
-    mentions: 1
-  - title: 'GTAGym: Real AAA Game Tasks Environment for Evaluation and Reinforcement Learning'
-    url: https://huggingface.co/papers/2611.13028
-    sourceNames:
-      - Hugging Face Papers
-    sourceTypes:
-      - papers
-    score: 50
-    mentions: 1
-  - title: Incentivizing Self-Learning in Large Language Models via Reinforcement Learning
-    url: https://huggingface.co/papers/2610.39671
-    sourceNames:
-      - Hugging Face Papers
-    sourceTypes:
-      - papers
-    score: 50
-    mentions: 1
-  - title: 'Interactive Visual Gym: Evaluating Visual Interaction Models with Simulated Users in Interactive Worlds'
-    url: https://huggingface.co/papers/2611.08286
-    sourceNames:
-      - Hugging Face Papers
-    sourceTypes:
-      - papers
-    score: 50
-    mentions: 1
-  - title: 'Mixed Signals: Weight-Space Programming for EEG and ECG'
-    url: https://huggingface.co/papers/2611.13758
-    sourceNames:
-      - Hugging Face Papers
-    sourceTypes:
-      - papers
-    score: 50
-    mentions: 1
-  - title: Module-Aware Optimization for Graph Neural Networks
-    url: https://huggingface.co/papers/2611.08379
-    sourceNames:
-      - Hugging Face Papers
-    sourceTypes:
-      - papers
-    score: 50
-    mentions: 1
-  - title: 'PolyRoute: A Twelve-Language and Code-Mixed Benchmark for Typed-Decision Routing, with Baselines and a Leaderboard'
-    url: https://huggingface.co/papers/2611.13843
-    sourceNames:
-      - Hugging Face Papers
-    sourceTypes:
-      - papers
-    score: 50
-    mentions: 1
-  - title: 'Precision on Demand: Escalating Weight Bits at Uncertain Decoding Steps in a Small Local Model'
-    url: https://huggingface.co/papers/2611.14418
-    sourceNames:
-      - Hugging Face Papers
-    sourceTypes:
-      - papers
-    score: 50
-    mentions: 1
-  - title: Probing Transformer Representations Layer by Layer, Module by Module
-    url: https://huggingface.co/papers/2611.11531
-    sourceNames:
-      - Hugging Face Papers
-    sourceTypes:
-      - papers
-    score: 50
-    mentions: 1
-  - title: 'Read Less, Solve More: Token-Efficient Sparse Reading of External Content for AI Agents'
-    url: https://huggingface.co/papers/2608.22237
-    sourceNames:
-      - Hugging Face Papers
-    sourceTypes:
-      - papers
-    score: 50
-    mentions: 1
-  - title: Scaling Mathematical Proof Supervision from Structured Textbooks
-    url: https://huggingface.co/papers/2610.40394
-    sourceNames:
-      - Hugging Face Papers
-    sourceTypes:
-      - papers
-    score: 50
-    mentions: 1
-  - title: 'ScrapeBench: Evaluating Legal Compliance of AI Agents in Website Scraping'
-    url: https://huggingface.co/papers/2611.11306
-    sourceNames:
-      - Hugging Face Papers
-    sourceTypes:
-      - papers
-    score: 50
-    mentions: 1
-  - title: 'SteerDistill: Quantizing LLM Agents via Closed-Loop Teacher Steering'
-    url: https://huggingface.co/papers/2611.13410
-    sourceNames:
-      - Hugging Face Papers
-    sourceTypes:
-      - papers
-    score: 50
-    mentions: 1
-  - title: Subliminal Learning in Vision-Language Models
-    url: https://huggingface.co/papers/2611.08538
-    sourceNames:
-      - Hugging Face Papers
-    sourceTypes:
-      - papers
-    score: 50
-    mentions: 1
-  - title: Where Does Alignment Emerge and What Does It Mean? A Closer Look at the Platonic Representation Hypothesis
-    url: https://huggingface.co/papers/2611.12869
-    sourceNames:
-      - Hugging Face Papers
-    sourceTypes:
-      - papers
-    score: 50
-    mentions: 1
-  - title: 'WMIP: A Working-Memory-Inspired Programmable Probe of Cumulative State Tracking in Large Language Models'
-    url: https://huggingface.co/papers/2603.27343
-    sourceNames:
-      - Hugging Face Papers
-    sourceTypes:
-      - papers
-    score: 50
-    mentions: 1
-  - title: Trump had urged Nvidia’s Jensen Huang to fight for his job
-    url: https://www.nytimes.com/2026/11/12/us/politics/trump-jensen-huang-nvidia.html
+  - title: Microsoft Outlook/365 still down after 12 hours
+    url: https://twitter.com/MSFT365Status/status/2121079061774491735
     sourceNames:
       - Hacker News
     sourceTypes:
       - community
-    score: 49.68
+    score: 52.36
     mentions: 1
-  - title: NYC Council passes ban on 'surveillance pricing'
-    url: https://gothamist.com/news/nyc-council-passes-ban-on-surveillance-pricing-that-relies-on-personal-data
+  - title: 'Work at the Frontier: AI’s effect on freelance work'
+    url: https://openai.com/index/ai-effect-on-freelance-work
+    sourceNames:
+      - OpenAI Blog
+    sourceTypes:
+      - official
+    score: 52.33
+    mentions: 1
+  - title: Helping caregivers use AI in everyday life
+    url: https://openai.com/index/helping-caregivers-use-ai-in-everyday-life
+    sourceNames:
+      - OpenAI Blog
+    sourceTypes:
+      - official
+    score: 52.27
+    mentions: 1
+  - title: Closing the AI guidance gap in education
+    url: https://openai.com/index/closing-ai-guidance-gap-education
+    sourceNames:
+      - OpenAI Blog
+    sourceTypes:
+      - official
+    score: 52.17
+    mentions: 1
+  - title: JioStar’s chief architect on AI discovery at 500M-user scale
+    url: https://openai.com/index/jiostar-vijay-seshadri
+    sourceNames:
+      - OpenAI Blog
+    sourceTypes:
+      - official
+    score: 52.13
+    mentions: 1
+  - title: Introducing Businesses in ChatGPT
+    url: https://openai.com/index/introducing-businesses-chatgpt
+    sourceNames:
+      - OpenAI Blog
+    sourceTypes:
+      - official
+    score: 52.02
+    mentions: 1
+  - title: IceWM
+    url: https://ice-wm.org/
     sourceNames:
       - Hacker News
     sourceTypes:
       - community
-    score: 49.4
+    score: 51.84
+    mentions: 1
+  - title: 'BirdDreams: Joint Perspective and BEV Video Generation for a Plausible, Reactive Driving World Model'
+    url: https://huggingface.co/papers/2611.14815
+    sourceNames:
+      - Hugging Face Papers
+    sourceTypes:
+      - papers
+    score: 50
+    mentions: 1
+  - title: 'Duo: A Reciprocal World Model for Full-Duplex Interaction'
+    url: https://huggingface.co/papers/2611.15131
+    sourceNames:
+      - Hugging Face Papers
+    sourceTypes:
+      - papers
+    score: 50
+    mentions: 1
+  - title: Factored One-sided Adam-Moment for Practical and Scalable SOAP
+    url: https://huggingface.co/papers/2611.16905
+    sourceNames:
+      - Hugging Face Papers
+    sourceTypes:
+      - papers
+    score: 50
+    mentions: 1
+  - title: From Large Language Models to Efficient System One Models via Adaptive Computation
+    url: https://huggingface.co/papers/2611.16321
+    sourceNames:
+      - Hugging Face Papers
+    sourceTypes:
+      - papers
+    score: 50
+    mentions: 1
+  - title: 'G-STAR: Group-Scaled Token Capacity for Deeply Compressed Autoregressive Generation'
+    url: https://huggingface.co/papers/2611.13004
+    sourceNames:
+      - Hugging Face Papers
+    sourceTypes:
+      - papers
+    score: 50
+    mentions: 1
+  - title: 'On the Design of Hyper-Connections: Simplification, Stability, and Scalability'
+    url: https://huggingface.co/papers/2611.05984
+    sourceNames:
+      - Hugging Face Papers
+    sourceTypes:
+      - papers
+    score: 50
+    mentions: 1
+  - title: 'PhysLoop: Harnessing LLMs'' Physics Awareness for Self-Improving Video Generation Models'
+    url: https://huggingface.co/papers/2611.16748
+    sourceNames:
+      - Hugging Face Papers
+    sourceTypes:
+      - papers
+    score: 50
+    mentions: 1
+  - title: 'Show HN: I built a Rick and Morty explainer video generator'
+    url: https://usediorama.com/rick-and-morty
+    sourceNames:
+      - Hacker News
+    sourceTypes:
+      - community
+    score: 50
+    mentions: 1
+  - title: 'SO-Arena: Benchmarking the Capability Spectrum and Reliability of System One Models'
+    url: https://huggingface.co/papers/2611.15777
+    sourceNames:
+      - Hugging Face Papers
+    sourceTypes:
+      - papers
+    score: 50
+    mentions: 1
+  - title: 'UniSpark: Exploring Hybrid Attention for Multimodal Understanding and Generation'
+    url: https://huggingface.co/papers/2611.16517
+    sourceNames:
+      - Hugging Face Papers
+    sourceTypes:
+      - papers
+    score: 50
+    mentions: 1
+  - title: 'WorldDraft: If Code Builds the World, Can Video Models Just Render It?'
+    url: https://huggingface.co/papers/2611.16217
+    sourceNames:
+      - Hugging Face Papers
+    sourceTypes:
+      - papers
+    score: 50
+    mentions: 1
+  - title: Merge builds product and business tools with OpenAI technology
+    url: https://openai.com/index/merge-builds-with-openai
+    sourceNames:
+      - OpenAI Blog
+    sourceTypes:
+      - official
+    score: 49.36
+    mentions: 1
+  - title: Microsoft struggling to restore service as global outage affects services
+    url: https://www.bbc.com/news/articles/c5gm3g9ldz8xo
+    sourceNames:
+      - Hacker News
+    sourceTypes:
+      - community
+    score: 48.92
     mentions: 1
   - title: 'Beyond code generation: A developer’s guide to agentic engineering'
     url: https://github.blog/ai-and-ml/github-copilot/beyond-code-generation-a-developers-guide-to-agentic-engineering/
@@ -1038,8 +1014,88 @@ all:
       - media
     score: 48
     mentions: 1
-  - title: 'Ask HN: Do you distrust OSS projects with Claude commits?'
-    url: https://news.ycombinator.com/item?id=50477517
+  - title: Outlook still down for anyone else?
+    url: https://news.ycombinator.com/item?id=50478356
+    sourceNames:
+      - Hacker News
+    sourceTypes:
+      - community
+    score: 47.8
+    mentions: 1
+  - title: Read the Aubrey-Maturin series. Before it's too late
+    url: https://mapwriting.substack.com/p/read-the-aubrey-maturin-series-before
+    sourceNames:
+      - Hacker News
+    sourceTypes:
+      - community
+    score: 47.68
+    mentions: 1
+  - title: Kuken Industries searches 70 years of drawings in minutes
+    url: https://openai.com/index/kuken
+    sourceNames:
+      - OpenAI Blog
+    sourceTypes:
+      - official
+    score: 47.4
+    mentions: 1
+  - title: ChatGPT Enterprise now available in AWS Marketplace
+    url: https://openai.com/index/chatgpt-enterprise-aws-marketplace
+    sourceNames:
+      - OpenAI Blog
+    sourceTypes:
+      - official
+    score: 47.35
+    mentions: 1
+  - title: 'Control Room: A central system to track and stop model workloads across our research infrastructure'
+    url: https://openai.com/index/control-room
+    sourceNames:
+      - OpenAI Blog
+    sourceTypes:
+      - official
+    score: 47.29
+    mentions: 1
+  - title: Partnering with Hacktron to find vulnerabilities in OpenAI’s systems
+    url: https://openai.com/index/partnering-with-hacktron
+    sourceNames:
+      - OpenAI Blog
+    sourceTypes:
+      - official
+    score: 47.21
+    mentions: 1
+  - title: CodeRabbit scales agentic software development and ships 20x more
+    url: https://openai.com/index/coderabbit-codex-daybreak
+    sourceNames:
+      - OpenAI Blog
+    sourceTypes:
+      - official
+    score: 47.17
+    mentions: 1
+  - title: Mythos got Claude running on AMD chips in three days, a job that took months
+    url: https://madrobot.blog/2026/11/11/anthropic-mythos-claude-amd-chips-three-days/
+    sourceNames:
+      - Hacker News
+    sourceTypes:
+      - community
+    score: 47.16
+    mentions: 1
+  - title: Cogent and OpenAI build cyber defense factories for enterprises
+    url: https://openai.com/index/cogent-security
+    sourceNames:
+      - OpenAI Blog
+    sourceTypes:
+      - official
+    score: 46.95
+    mentions: 1
+  - title: 在快 AI 时代，我是怎么把 Mole 做成一款「慢产品」的？
+    url: https://sspai.com/post/118512
+    sourceNames:
+      - 少数派 sspai
+    sourceTypes:
+      - community
+    score: 46.9
+    mentions: 1
+  - title: Microsoft outage drags on for hours, disrupting Outlook, Teams for thousands
+    url: https://www.reuters.com/technology/microsoft-365-outlook-down-thousands-us-users-downdetector-shows-2026-11-12/
     sourceNames:
       - Hacker News
     sourceTypes:
@@ -1054,40 +1110,32 @@ all:
       - media
     score: 46.85
     mentions: 1
-  - title: Google Antigravity Swarm (/Swarm)
-    url: https://antigravity.google/docs/swarm/
+  - title: 'The average cost for a new vehicle in the U.S. hits a record high: over $51,000'
+    url: https://www.npr.org/2026/11/10/nx-s1-6026659/average-vehicle-price-record-high
     sourceNames:
       - Hacker News
     sourceTypes:
       - community
     score: 46.84
     mentions: 1
-  - title: Bill Gross is giving away 300k climate tech startup ideas – for free
-    url: https://impactloop.com/article/serial-entrepreneur-bill-gross-is-giving-away-300-000-climate-tech-startup-ideas-for-free
+  - title: 'State of the tech job market: late 2026'
+    url: https://www.lennysnewsletter.com/p/state-of-the-tech-job-market-late
     sourceNames:
       - Hacker News
     sourceTypes:
       - community
     score: 46.72
     mentions: 1
-  - title: The Zohar 'A form of divine Solomonoff induction '
-    url: https://willdepue.net/writings/the-zohar/
-    sourceNames:
-      - Hacker News
-    sourceTypes:
-      - community
-    score: 46.72
-    mentions: 1
-  - title: '''Transition regret'' is rare, according to study'
-    url: https://www.them.us/answers-and-advice/health/transition-regret-extremely-rare
+  - title: Anthropic carelessly killed a Claude Code feature users built on, no warning
+    url: https://github.com/anthropics/claude-code/issues/109446
     sourceNames:
       - Hacker News
     sourceTypes:
       - community
     score: 46.68
     mentions: 1
-  - title: 'Male Pattern Baldness: Extended-Release Minoxidil Regrows Hair in Phase 3 Trial'
-    url: https://www.medscape.com/viewarticle/male-pattern-baldness-extended-release-minoxidil-regrows-2026a10013pk
+  - title: Let's Write a PostScript Interpreter
+    url: https://beyondloom.com/blog/postscript.html
     sourceNames:
       - Hacker News
     sourceTypes:
@@ -1102,16 +1150,8 @@ all:
       - media
     score: 46.67
     mentions: 1
-  - title: Apple employee charged with murder following fatal accident near Apple Park
-    url: https://appleinsider.com/articles/26/11/11/apple-employee-charged-with-murder-following-fatal-accident-near-apple-park
-    sourceNames:
-      - Hacker News
-    sourceTypes:
-      - community
-    score: 46.6
-    mentions: 1
-  - title: Claude designed FPGA scaler board for 6th-gen consoles
-    url: https://github.com/bryfur/tang-av-scaler
+  - title: Jensen Huang expected to testify before Congress
+    url: https://www.theguardian.com/technology/live/2026/nov/13/nvidia-jensen-huang-to-testify-before-congress-live-latest-updates
     sourceNames:
       - Hacker News
     sourceTypes:
@@ -1126,40 +1166,64 @@ all:
       - media
     score: 46.58
     mentions: 1
-  - title: Intelligent Eyewear with Gemini
-    url: https://glasses.google/
+  - title: AI Security Wiki
+    url: https://nachi065.github.io/AI-Security-Wiki/
     sourceNames:
       - Hacker News
     sourceTypes:
       - community
     score: 46.56
     mentions: 1
-  - title: No, AI agents did not discover a previously unknown Maya site
-    url: https://www.theverge.com/ai-artificial-intelligence/1032125/ai-agents-maya-site-archeology-discovery
-    sourceNames:
-      - Hacker News
-    sourceTypes:
-      - community
-    score: 46.56
-    mentions: 1
-  - title: 'Show HN: KittyBrowser, I built a web browser in your terminal'
-    url: https://github.com/graiz/kittybrowser
-    sourceNames:
-      - Hacker News
-    sourceTypes:
-      - community
-    score: 46.56
-    mentions: 1
-  - title: Elon Musk says it will be an honor to hire Jensen Huang
-    url: https://www.independent.co.uk/bulletin/news/elon-musk-nvidia-ceo-jensen-huang-hiring-b3083932.html
+  - title: Fake Shemp
+    url: https://en.wikipedia.org/wiki/Fake_Shemp
     sourceNames:
       - Hacker News
     sourceTypes:
       - community
     score: 46.48
     mentions: 1
-  - title: FBI says US has seized $1.2B worth of cryptocurrency stolen from Binance
-    url: https://apnews.com/article/fbi-binance-cryptocurrency-theft-north-korea-41be4834083e596a8facfd719f851cae
+  - title: FDA Approves First Factor Xla Inhibitor to Help Prevent Stroke
+    url: https://www.fda.gov/news-events/press-announcements/fda-approves-first-factor-xla-inhibitor-help-prevent-stroke-certain-adults-high-risk
+    sourceNames:
+      - Hacker News
+    sourceTypes:
+      - community
+    score: 46.48
+    mentions: 1
+  - title: Jensen Huang's Downfall Is a Sign of Silicon Valley's Power Drain
+    url: https://www.wsj.com/tech/jensen-huang-nvidia-silicon-valley-ce74b63f
+    sourceNames:
+      - Hacker News
+    sourceTypes:
+      - community
+    score: 46.48
+    mentions: 1
+  - title: Mac-assed Mac app (2020)
+    url: https://daringfireball.net/linked/2020/03/20/mac-assed-mac-apps
+    sourceNames:
+      - Hacker News
+    sourceTypes:
+      - community
+    score: 46.48
+    mentions: 1
+  - title: 'Show HN: PharmA2A, an open protocol for pharmacy-to-supplier orders on A2A'
+    url: https://github.com/pharma2a/pharma2a
+    sourceNames:
+      - Hacker News
+    sourceTypes:
+      - community
+    score: 46.48
+    mentions: 1
+  - title: The Land and the Landfill
+    url: https://urbanomnibus.net/2026/11/the-land-and-the-landfill/
+    sourceNames:
+      - Hacker News
+    sourceTypes:
+      - community
+    score: 46.48
+    mentions: 1
+  - title: The Scandal Is Bigger Than Jensen Huang
+    url: https://www.theatlantic.com/international/2026/11/nvidia-china-ai-regulation/689387/
     sourceNames:
       - Hacker News
     sourceTypes:
@@ -1174,56 +1238,16 @@ all:
       - community
     score: 46.46
     mentions: 1
-  - title: First Strike
-    url: https://geohot.github.io//blog/jekyll/update/2026/11/13/first-strike.html
+  - title: 'Don''t Underestimate Swift: Learnings Building Back Ends with Hummingbird/Vapor'
+    url: https://wearecommunity.io/communities/mobilepeople/articles/8881
     sourceNames:
       - Hacker News
     sourceTypes:
       - community
     score: 46.44
     mentions: 1
-  - title: The Guerrilla Artist Who Fixed L.A.'S Worst Freeway Sign
-    url: https://thelandmag.com/richard-ankrom-guerrilla-public-service-los-angeles-free/
-    sourceNames:
-      - Hacker News
-    sourceTypes:
-      - community
-    score: 46.44
-    mentions: 1
-  - title: CyberGate – vLLM plugin to unlock cybersecurity without weight edits
-    url: https://github.com/kncshw/cybergate
-    sourceNames:
-      - Hacker News
-    sourceTypes:
-      - community
-    score: 46.36
-    mentions: 1
-  - title: Fable 5.2 just revealed how shady Anthropic is [video]
-    url: https://www.youtube.com/watch?v=4BnLL7tUGmI
-    sourceNames:
-      - Hacker News
-    sourceTypes:
-      - community
-    score: 46.36
-    mentions: 1
-  - title: 'Show HN: AgentLeak – open-source privacy testing for multi-agent LLM systems'
-    url: https://github.com/Privatris/AgentLeak
-    sourceNames:
-      - Hacker News
-    sourceTypes:
-      - community
-    score: 46.36
-    mentions: 1
-  - title: The Jensen Huang Scandal Should Change Everything
-    url: https://www.theatlantic.com/international/2026/11/nvidia-affair-chips-china/689417/
-    sourceNames:
-      - Hacker News
-    sourceTypes:
-      - community
-    score: 46.36
-    mentions: 1
-  - title: Turning Teacher Expertise into AI-Generated Educational Simulations
-    url: https://gail.wharton.upenn.edu/primer/
+  - title: Scientists claim the universe is twice as old as believed
+    url: https://geekspin.co/scientists-claim-the-universe-is-twice-as-old-as-believed/
     sourceNames:
       - Hacker News
     sourceTypes:
@@ -1342,85 +1366,53 @@ all:
       - official
     score: 43.69
     mentions: 1
-  - title: Making global data easier to explore
-    url: https://blog.google/innovation-and-ai/technology/ai/google-un-data-commons-platform/
+  - title: Setting a new standard for responsible AI infrastructure
+    url: https://openai.com/index/setting-new-standard-responsible-ai-infrastructure
     sourceNames:
-      - Google AI Blog
+      - OpenAI Blog
     sourceTypes:
       - official
-    score: 43.18
+    score: 43.48
     mentions: 1
-  - title: AI for Societal Impact
-    url: https://blog.google/innovation-and-ai/technology/ai/ai-for-societal-impact/
+  - title: 'GPT‑6 Cyber: Advancing the frontier of aligned cybersecurity agents'
+    url: https://openai.com/index/introducing-gpt-6-cyber
     sourceNames:
-      - Google AI Blog
+      - OpenAI Blog
+    sourceTypes:
+      - official
+    score: 43.3
+    mentions: 1
+  - title: Measuring how AI agents handle everyday wet-lab science
+    url: https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science
+    sourceNames:
+      - OpenAI Blog
+    sourceTypes:
+      - official
+    score: 43.27
+    mentions: 1
+  - title: Australian universities are creating AI-native graduates
+    url: https://openai.com/index/australian-universities-ai-native-graduates
+    sourceNames:
+      - OpenAI Blog
+    sourceTypes:
+      - official
+    score: 43.23
+    mentions: 1
+  - title: Flipsnack grows product signups with conversion optimization
+    url: https://openai.com/ads/customers/flipsnack
+    sourceNames:
+      - OpenAI Blog
     sourceTypes:
       - official
     score: 43.16
     mentions: 1
-  - title: Southeast Asia’s digital economy to hit $368 billion
-    url: https://blog.google/company-news/inside-google/around-the-globe/google-asia/e-conomy-sea-report-2026/
+  - title: Cult.fit builds operational muscle with Codex
+    url: https://openai.com/index/cultfit-builds-with-codex
     sourceNames:
-      - Google AI Blog
+      - OpenAI Blog
     sourceTypes:
       - official
-    score: 43.08
-    mentions: 1
-  - title: Co-creating the future of fashion with Google
-    url: https://blog.google/innovation-and-ai/technology/ai/google-flow-fashion-week/
-    sourceNames:
-      - Google AI Blog
-    sourceTypes:
-      - official
-    score: 43.02
-    mentions: 1
-  - title: 'Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips'
-    url: https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/
-    sourceNames:
-      - Google AI Blog
-    sourceTypes:
-      - official
-    score: 43
-    mentions: 1
-  - title: 'Gemini 4 Argon: Built to solve your hardest problems'
-    url: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/
-    sourceNames:
-      - Google AI Blog
-    sourceTypes:
-      - official
-    score: 42.97
-    mentions: 1
-  - title: New experts join Google’s AI & Economy team
-    url: https://blog.google/innovation-and-ai/technology/ai/expanding-ai-economy-research-bench/
-    sourceNames:
-      - Google AI Blog
-    sourceTypes:
-      - official
-    score: 42.95
-    mentions: 1
-  - title: Google Beam expands with new regions, partners, and customers
-    url: https://blog.google/innovation-and-ai/technology/research/google-beam-expansion/
-    sourceNames:
-      - Google AI Blog
-    sourceTypes:
-      - official
-    score: 42.89
-    mentions: 1
-  - title: 'Introducing Playground: Create and play custom games'
-    url: https://blog.google/innovation-and-ai/technology/ai/playground-experimental-gaming-platform/
-    sourceNames:
-      - Google AI Blog
-    sourceTypes:
-      - official
-    score: 42.83
-    mentions: 1
-  - title: 'Our newest AI Quest: Mapping the human brain'
-    url: https://blog.google/products-and-platforms/products/education/ai-quests-polar-peaks/
-    sourceNames:
-      - Google AI Blog
-    sourceTypes:
-      - official
-    score: 42.72
+    score: 42.92
     mentions: 1
   - title: Infinite Drive
     url: https://www.producthunt.com/products/infinite-drive
@@ -1430,13 +1422,13 @@ all:
       - product
     score: 42.64
     mentions: 1
-  - title: Sluice
-    url: https://www.producthunt.com/products/sluice-2
+  - title: Skysoon
+    url: https://www.producthunt.com/products/skysoon
     sourceNames:
       - Product Hunt
     sourceTypes:
       - product
-    score: 42.6
+    score: 42.63
     mentions: 1
   - title: Crossfade
     url: https://www.producthunt.com/products/crossfade
@@ -1462,14 +1454,6 @@ all:
       - product
     score: 42.57
     mentions: 1
-  - title: Watch the winning trailer from the Future Vision XPRIZE, The Gifted.
-    url: https://blog.google/innovation-and-ai/technology/ai/winner-future-vision-xprize/
-    sourceNames:
-      - Google AI Blog
-    sourceTypes:
-      - official
-    score: 42.57
-    mentions: 1
   - title: Harness Memory
     url: https://www.producthunt.com/products/epsilla
     sourceNames:
@@ -1477,14 +1461,6 @@ all:
     sourceTypes:
       - product
     score: 42.56
-    mentions: 1
-  - title: Foxpit
-    url: https://www.producthunt.com/products/foxpit
-    sourceNames:
-      - Product Hunt
-    sourceTypes:
-      - product
-    score: 42.55
     mentions: 1
   - title: Insight7 Voice AI Agents
     url: https://www.producthunt.com/products/insight7
@@ -1501,14 +1477,6 @@ all:
     sourceTypes:
       - product
     score: 42.48
-    mentions: 1
-  - title: The latest AI news we announced in October 2026
-    url: https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026/
-    sourceNames:
-      - Google AI Blog
-    sourceTypes:
-      - official
-    score: 42.44
     mentions: 1
   - title: ⌘+L
     url: https://www.producthunt.com/products/l
@@ -1702,6 +1670,14 @@ all:
       - product
     score: 26.61
     mentions: 1
+  - title: CanyonOS
+    url: https://www.producthunt.com/products/canyon-code
+    sourceNames:
+      - Product Hunt
+    sourceTypes:
+      - product
+    score: 26.53
+    mentions: 1
   - title: Omnigraph
     url: https://www.producthunt.com/products/omnigraph
     sourceNames:
@@ -1709,12 +1685,4 @@ all:
     sourceTypes:
       - product
     score: 26.52
-    mentions: 1
-  - title: Toki Matter
-    url: https://www.producthunt.com/products/toki-ai
-    sourceNames:
-      - Product Hunt
-    sourceTypes:
-      - product
-    score: 26.48
     mentions: 1

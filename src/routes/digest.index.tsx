@@ -170,7 +170,7 @@ function DigestIndex() {
           >
             <DayCard
               day={featured.day}
-              slug={featured.lead.slug}
+              slug={featured.day}
               titles={featured.posts.slice(0, 3).map((post) => post.title)}
               candidateCount={
                 getSourcesForDay(featured.day, featured.posts).candidateCount
@@ -188,7 +188,7 @@ function DigestIndex() {
                 >
                   <DayCard
                     day={digestDay.day}
-                    slug={digestDay.lead.slug}
+                    slug={digestDay.day}
                     titles={digestDay.posts
                       .slice(0, 3)
                       .map((post) => post.title)}

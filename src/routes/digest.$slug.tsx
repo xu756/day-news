@@ -209,7 +209,7 @@ function DigestPost() {
   return (
     <div className="mx-auto w-full max-w-5xl px-4 pb-8 pt-6 sm:px-6 lg:px-8">
       {/* Top Date Navigation Bar with Calendar */}
-      <div className="mb-4 flex items-center justify-between rounded-2xl border border-emerald-100 bg-white/80 px-3.5 py-2 shadow-xs backdrop-blur">
+      <div className="relative z-30 mb-4 flex items-center justify-between rounded-2xl border border-emerald-100 bg-white/80 px-3.5 py-2 shadow-xs backdrop-blur">
         {adjacent.prev ? (
           <Link
             to="/digest/$slug"
@@ -256,7 +256,7 @@ function DigestPost() {
           <span className="text-slate-300">|</span>
           <Link
             to="/digest/$slug/sources"
-            params={{ slug: digestDay.lead.slug }}
+            params={{ slug: digestDay.day }}
             className="transition hover:text-slate-800"
           >
             从 {sourceSummary.candidateCount} 条资讯中筛选
@@ -426,7 +426,7 @@ function DigestPost() {
           <RevealOnScroll className="will-change-transform" delayMs={200}>
             <FrontierRadar
               candidates={sourceSummary.all}
-              slug={digestDay.lead.slug}
+              slug={digestDay.day}
               totalCount={sourceSummary.candidateCount}
             />
           </RevealOnScroll>
@@ -459,7 +459,7 @@ function DigestPost() {
             <Link
               key={day.day}
               to="/digest/$slug"
-              params={{ slug: day.lead.slug }}
+              params={{ slug: day.day }}
               className="flex flex-col gap-1 rounded-2xl border border-slate-200 bg-white px-4 py-3 shadow-sm transition hover:border-emerald-200 hover:bg-emerald-50/40"
             >
               <span className="font-mono text-xs text-slate-400">
