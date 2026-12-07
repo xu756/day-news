@@ -1,5 +1,5 @@
 date: '2026-11-13'
-coverImage: https://cos.xu756.top/images/digest/2026-11-13/daily-cover.webp
+coverImage: https://cdn.xu756.top/images/digest/2026-11-13/daily-cover.webp
 coverAlt: 2026-11-13 快知速览封面
 candidateCount: 208
 featured:
@@ -726,7 +726,7 @@ all:
       - media
     score: 54.55
     mentions: 1
-  - title: 'Review: Apple''s M6 iMac is pricey, but it''s still a good choice for a clean desk'
+  - title: "Review: Apple's M6 iMac is pricey, but it's still a good choice for a clean desk"
     url: https://arstechnica.com/features/2026/11/review-apples-m6-imac-is-pricey-but-its-still-a-good-choice-for-a-clean-desk/
     sourceNames:
       - Ars Technica
@@ -942,7 +942,7 @@ all:
       - papers
     score: 50
     mentions: 1
-  - title: 'PhysLoop: Harnessing LLMs'' Physics Awareness for Self-Improving Video Generation Models'
+  - title: "PhysLoop: Harnessing LLMs' Physics Awareness for Self-Improving Video Generation Models"
     url: https://huggingface.co/papers/2611.16748
     sourceNames:
       - Hugging Face Papers
@@ -1238,7 +1238,7 @@ all:
       - community
     score: 46.46
     mentions: 1
-  - title: 'Don''t Underestimate Swift: Learnings Building Back Ends with Hummingbird/Vapor'
+  - title: "Don't Underestimate Swift: Learnings Building Back Ends with Hummingbird/Vapor"
     url: https://wearecommunity.io/communities/mobilepeople/articles/8881
     sourceNames:
       - Hacker News

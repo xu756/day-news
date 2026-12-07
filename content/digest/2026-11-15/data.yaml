@@ -1,5 +1,5 @@
 date: '2026-11-15'
-coverImage: https://cos.xu756.top/images/digest/2026-11-15/daily-cover.webp
+coverImage: https://cdn.xu756.top/images/digest/2026-11-15/daily-cover.webp
 coverAlt: 2026-11-15 快知速览封面
 candidateCount: 238
 featured:
@@ -526,7 +526,7 @@ all:
       - papers
     score: 50
     mentions: 1
-  - title: 'PhysLoop: Harnessing LLMs'' Physics Awareness for Self-Improving Video Generation Models'
+  - title: "PhysLoop: Harnessing LLMs' Physics Awareness for Self-Improving Video Generation Models"
     url: https://huggingface.co/papers/2611.16748
     sourceNames:
       - Hugging Face Papers
@@ -886,7 +886,7 @@ all:
       - media
     score: 46.55
     mentions: 1
-  - title: 'The MacBook Pro''s OLED PWM Problem: When a ''Better'' Display Becomes Worse to Use'
+  - title: "The MacBook Pro's OLED PWM Problem: When a 'Better' Display Becomes Worse to Use"
     url: https://macanorak.com/the-macbook-pros-oled-pwm-problem-when-a-better-display-becomes-worse-to-use/
     sourceNames:
       - Hacker News

@@ -1,5 +1,5 @@
 date: '2026-11-24'
-coverImage: https://cos.xu756.top/images/digest/2026-11-24/daily-cover.webp
+coverImage: https://cdn.xu756.top/images/digest/2026-11-24/daily-cover.webp
 coverAlt: 2026-11-24 快知速览封面
 candidateCount: 198
 featured:
@@ -622,7 +622,7 @@ all:
       - media
     score: 54.5
     mentions: 1
-  - title: 'F1 in Las Vegas: You''ve never seen an F1 race like this before'
+  - title: "F1 in Las Vegas: You've never seen an F1 race like this before"
     url: https://arstechnica.com/cars/2026/11/f1-in-las-vegas-youve-never-seen-an-f1-race-like-this-before/
     sourceNames:
       - Ars Technica
